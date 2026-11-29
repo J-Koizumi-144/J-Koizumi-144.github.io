@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/11/29: a park game with no return visits. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/11/29</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="park-game.css" type="text/css">
+    <script type="module" src="park-game.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-11-29" aria-current="page">2026/11/29</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/11/29</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+    <section class="paper problem-statement" lang="en" aria-labelledby="english">
+        <h2 id="english">English</h2>
+        <p>A park has an odd number of clearings and some paths connecting them.
+It is possible to travel between any two clearings by following the paths.
+Taro and Hanako play the following game.
+First, Taro places a ball in any clearing he chooses.
+Then, starting with Hanako, they take turns moving the ball along one path to an adjacent clearing.
+A clearing that has already held the ball may never be visited again, and a player who cannot move the ball loses.
+Prove that Taro has a winning strategy.</p>
+    </section>
+    <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+        <h2 id="japanese">日本語</h2>
+        <p>ある公園には奇数個の広場と，広場どうしを結ぶ何本かの道がある．
+どの二つの広場の間も道をたどって行き来できる．
+太郎と花子が次のゲームをする．
+まず太郎が好きな広場にボールを置く．
+その後，花子から始めて交互に，道を1本通ってボールを隣の広場へ動かす．
+一度でもボールを置いた広場には二度と入れず，ボールを動かせなくなった人が負ける．
+太郎に必勝法があることを示せ．</p>
+    </section>
+    <section aria-labelledby="try-it">
+        <h2 id="try-it">Try it</h2>
+        <noscript><p>Enable JavaScript to play. <span lang="ja">操作するにはJavaScriptを有効にしてください．</span></p></noscript>
+        <div id="park-game" class="park-game" lang="en" hidden>
+            <div class="park-settings">
+                <button type="button" id="park-shuffle" data-copy="shuffle">New park</button>
+                <label><span data-copy="language" lang="ja">言語</span>
+                    <select id="park-language" aria-label="Language">
+                        <option value="en" lang="en">English</option>
+                        <option value="ja" lang="ja">日本語</option>
+                    </select>
+                </label>
+            </div>
+            <div class="park-label-row">
+                <span class="park-name"></span>
+                <span class="park-identity" data-copy="identity">You: Taro</span>
+                <span class="park-count"></span>
+            </div>
+            <div class="park-board" role="group" aria-describedby="park-status">
+                <svg class="park-roads" viewBox="0 0 600 520" aria-hidden="true"></svg>
+                <span class="park-ball" aria-hidden="true" hidden></span>
+            </div>
+            <p id="park-status" class="park-status" role="status" aria-live="polite" aria-atomic="true"></p>
+            <div class="park-actions">
+                <button type="button" id="park-undo" data-copy="undo" disabled>Undo</button>
+                <button type="button" id="park-reset" data-copy="reset" disabled>Reset</button>
+            </div>
+        </div>
+    </section>
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation">
+        <a href="2026-11-28.html" rel="prev">&larr; 2026/11/28</a>
+        <a href="../daily_math_puzzle.html">All Problems</a>
+    </nav>
+</body>
+</html>
