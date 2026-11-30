@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/11/30: sorting the mail. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/11/30</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="mail-sorting.css" type="text/css">
+    <script type="module" src="mail-sorting.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-11-30" aria-current="page">2026/11/30</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/11/30</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+        <section class="paper problem-statement" lang="en" aria-labelledby="english">
+            <h2 id="english">English</h2>
+            <p>There are finitely many letters to deliver, each with a specified sender and recipient.
+Each person sends at most 3 letters and receives at most 3 letters.</p>
+            <p>We want to assign a delivery day to each letter so that, among the letters delivered on any one day, each person is the sender of at most one and the recipient of at most one.
+A person may be the sender of one letter and the recipient of another on the same day.</p>
+            <p>Prove that all the letters can be delivered in at most 3 days.</p>
+        </section>
+
+        <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+            <h2 id="japanese">日本語</h2>
+            <p>配達する手紙が何通かあり，各手紙の差出人と受取人は決まっている．
+どの人も，差し出す手紙は3通以下，受け取る手紙も3通以下である．</p>
+            <p>手紙ごとに配達日を決め，同じ日に配達される手紙について，各人が差出人となるものも，受取人となるものも，それぞれ1通以下にしたい．
+同じ日に1通の差出人と別の1通の受取人になってもよい．</p>
+            <p>すべての手紙を3日以内で配達できることを示せ．</p>
+        </section>
+
+        <section aria-labelledby="try-it">
+        <h2 id="try-it">Try it</h2>
+        <noscript><p>Enable JavaScript to try the puzzle. <span lang="ja">操作するにはJavaScriptを有効にしてください．</span></p></noscript>
+        <div id="mail-sorting" class="coin-game mail-sorting" lang="en" hidden>
+            <div class="game-settings mail-settings">
+                <div class="mail-generation">
+                    <label for="mail-people"><span data-copy="people">People</span>
+                        <select id="mail-people">
+                            <option>3</option><option selected>4</option><option>5</option><option>6</option><option>7</option><option>8</option>
+                        </select>
+                    </label>
+                    <button type="button" id="mail-new" data-copy="newLetters">New letters</button>
+                </div>
+                <label><span id="mail-language-label" data-copy="language">言語</span>
+                    <select id="mail-language" aria-label="Language / 言語">
+                        <option value="en" lang="en">English</option>
+                        <option value="ja" lang="ja">日本語</option>
+                    </select>
+                </label>
+            </div>
+            <p id="mail-instruction" class="mail-instruction" data-copy="instruction">Select a letter, then tap a delivery day.</p>
+            <span id="mail-key-help" class="mail-sr-only" data-copy="keys">With a letter focused, press 1, 2 or 3 to choose a day, or 0 to return it. Arrow keys move between letters; Escape cancels selection.</span>
+            <div class="mail-desk">
+                <section class="mail-tray mail-unsorted" data-day="0" aria-labelledby="mail-day-0">
+                    <button id="mail-day-0" class="mail-destination" type="button" data-destination="0"><span data-copy="unsorted">Unsorted</span><span class="mail-count" aria-hidden="true">12</span></button>
+                    <div class="mail-slots" data-slots="0"></div>
+                    <p class="mail-empty" data-copy="emptySource">All letters sorted</p>
+                </section>
+                <div class="mail-days">
+                    <section class="mail-tray" data-day="1" aria-labelledby="mail-day-1">
+                        <button id="mail-day-1" class="mail-destination" type="button" data-destination="1"><span data-copy="day1">Day 1</span><span class="mail-count" aria-hidden="true">0</span></button>
+                        <div class="mail-slots" data-slots="1"></div>
+                        <p class="mail-empty" data-copy="emptyDay">No letters</p>
+                        <p class="mail-tray-status"></p>
+                    </section>
+                    <section class="mail-tray" data-day="2" aria-labelledby="mail-day-2">
+                        <button id="mail-day-2" class="mail-destination" type="button" data-destination="2"><span data-copy="day2">Day 2</span><span class="mail-count" aria-hidden="true">0</span></button>
+                        <div class="mail-slots" data-slots="2"></div>
+                        <p class="mail-empty" data-copy="emptyDay">No letters</p>
+                        <p class="mail-tray-status"></p>
+                    </section>
+                    <section class="mail-tray" data-day="3" aria-labelledby="mail-day-3">
+                        <button id="mail-day-3" class="mail-destination" type="button" data-destination="3"><span data-copy="day3">Day 3</span><span class="mail-count" aria-hidden="true">0</span></button>
+                        <div class="mail-slots" data-slots="3"></div>
+                        <p class="mail-empty" data-copy="emptyDay">No letters</p>
+                        <p class="mail-tray-status"></p>
+                    </section>
+                </div>
+            </div>
+            <div class="mail-summary"><span id="mail-progress"></span><span id="mail-conflicts"></span></div>
+            <p id="mail-status" class="mail-status" role="status" aria-live="polite" aria-atomic="true"></p>
+            <div class="game-actions mail-actions">
+                <button type="button" id="mail-undo" data-copy="undo" disabled>Undo</button>
+                <button type="button" id="mail-reset" data-copy="reset" disabled>Reset</button>
+                <label class="mail-highlight"><input type="checkbox" id="mail-highlight" checked><span data-copy="highlight">Show conflicts</span></label>
+            </div>
+        </div>
+    </section>
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation">
+        <a href="2026-11-29.html" rel="prev">&larr; 2026/11/29</a>
+        <a href="../daily_math_puzzle.html">All Problems</a>
+    </nav>
+</body>
+</html>
