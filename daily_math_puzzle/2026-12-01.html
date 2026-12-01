@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/12/01: connected lamps. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/12/01</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="connected-lamps.css" type="text/css">
+    <script type="module" src="connected-lamps.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-12-01" aria-current="page">2026/12/01</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/12/01</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+        <section class="paper problem-statement" lang="en" aria-labelledby="english">
+        <h2 id="english">English</h2>
+        <p>There are finitely many lamps, with lines joining some pairs of lamps.
+Initially, all the lamps are off.
+In one move, choose a lamp and toggle that lamp and every lamp directly connected to it by a line: on becomes off, and off becomes on.</p>
+        <p>Prove that, however the lines are arranged, all the lamps can be turned on after finitely many moves.</p>
+    </section>
+
+        <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+        <h2 id="japanese">日本語</h2>
+        <p>いくつかのランプがあり，何組かのランプどうしが線で結ばれている．
+初めはすべて消えている．
+1回の操作ではランプを一つ選び，そのランプと，それと線で直接結ばれたすべてのランプの点灯・消灯を反転する．</p>
+        <p>線の結び方にかかわらず，有限回の操作ですべてのランプを点灯できることを示せ．</p>
+    </section>
+
+        <section aria-labelledby="try-it">
+        <h2 id="try-it">Try it</h2>
+        <noscript><p>Enable JavaScript to try the puzzle. <span lang="ja">操作するにはJavaScriptを有効にしてください．</span></p></noscript>
+        <div id="connected-lamps" class="coin-game connected-lamps" lang="en" hidden>
+            <div class="game-settings lamps-settings">
+                <div class="lamps-generation">
+                    <label for="lamps-count"><span data-copy="count">Lamps</span>
+                        <select id="lamps-count">
+                            <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option>
+                            <option>7</option><option selected>8</option><option>9</option><option>10</option><option>11</option><option>12</option>
+                        </select>
+                    </label>
+                    <button type="button" id="lamps-new" data-copy="newGraph">New graph</button>
+                </div>
+                <label><span id="lamps-language-label" data-copy="language">言語</span>
+                    <select id="lamps-language" aria-label="Language / 言語">
+                        <option value="en" lang="en">English</option>
+                        <option value="ja" lang="ja">日本語</option>
+                    </select>
+                </label>
+            </div>
+            <p class="lamps-instruction" data-copy="instruction">Tap a lamp to toggle it and its neighbours.</p>
+            <div class="lamps-board" id="lamps-board" role="group" aria-label="Lamps">
+                <svg id="lamps-wires" viewBox="0 0 360 360" aria-hidden="true"></svg>
+                <div id="lamps-buttons"></div>
+            </div>
+            <dl class="lamps-stats">
+                <div><dt data-copy="lit">Lit</dt><dd id="lamps-lit">0 / 8</dd></div>
+                <div><dt data-copy="moves">Moves</dt><dd id="lamps-moves">0</dd></div>
+                <div><dt data-copy="last">Last pressed</dt><dd id="lamps-last">—</dd></div>
+            </dl>
+            <p id="lamps-status" class="lamps-status" role="status" aria-live="polite" aria-atomic="true"></p>
+            <div class="game-actions lamps-actions">
+                <button type="button" id="lamps-undo" data-copy="undo" disabled>Undo</button>
+                <button type="button" id="lamps-reset" data-copy="reset" disabled>Reset</button>
+            </div>
+        </div>
+    </section>
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation">
+        <a href="2026-11-30.html" rel="prev">&larr; 2026/11/30</a>
+        <a href="../daily_math_puzzle.html">All Problems</a>
+    </nav>
+</body>
+</html>

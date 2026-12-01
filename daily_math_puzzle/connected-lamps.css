@@ -1,0 +1,71 @@
+.connected-lamps {
+    --lamp-ink: #344840;
+    --lamp-accent: #4e7666;
+    --lamp-gold: #f1cb67;
+    color: var(--lamp-ink);
+    border-color: #cbd2cc;
+}
+.connected-lamps[hidden] { display: none; }
+.connected-lamps *, .connected-lamps *::before, .connected-lamps *::after { box-sizing: border-box; }
+.connected-lamps .lamps-generation { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.connected-lamps .lamps-settings { gap: 12px 20px; }
+.connected-lamps .lamps-instruction { margin: 20px 0 14px; font-size: 15px; }
+.connected-lamps .lamps-board {
+    position: relative;
+    width: 100%;
+    max-width: 520px;
+    aspect-ratio: 1;
+    margin: 0 auto;
+    background: #f7f8f4;
+    border: 1px solid #dce1d8;
+    border-radius: 12px;
+    touch-action: auto;
+    transition: border-color 160ms, box-shadow 160ms;
+}
+.connected-lamps .lamps-board[data-complete="true"] { border-color: #c9a244; box-shadow: inset 0 0 0 2px #e6c469; }
+.connected-lamps #lamps-wires, .connected-lamps #lamps-buttons { position: absolute; inset: 0; width: 100%; height: 100%; }
+.connected-lamps #lamps-wires { overflow: visible; pointer-events: none; }
+.connected-lamps .lamp-wire { fill: none; stroke: #b1bbb3; stroke-width: 1.8px; vector-effect: non-scaling-stroke; }
+.connected-lamps .lamp-wire[data-recent="true"] { stroke: var(--lamp-accent); stroke-width: 2.5px; }
+.connected-lamps .lamp-button {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: clamp(44px, 7vw, 56px);
+    height: clamp(44px, 7vw, 56px);
+    min-height: 44px;
+    padding: 0;
+    border: 2px solid #8e9b91;
+    border-radius: 50%;
+    color: #3c4c42;
+    background: #e4e9e1;
+    box-shadow: 0 2px 3px #24382b14;
+    touch-action: auto;
+    -webkit-tap-highlight-color: transparent;
+    transition: background-color 130ms, box-shadow 130ms;
+}
+.connected-lamps .lamp-button:not(:disabled):hover { background: #d7e1d5; border-color: #5b7969; }
+.connected-lamps .lamp-button[aria-pressed="true"] { background: var(--lamp-gold); border-color: #b88d33; color: #514019; box-shadow: 0 0 0 5px #f3d67b26, 0 0 22px #efc25145; }
+.connected-lamps .lamp-button[aria-pressed="true"]:hover { background: #f7d47c; border-color: #926d23; }
+.connected-lamps .lamp-button[data-recent="true"] { outline: 2px dashed var(--lamp-accent); outline-offset: 4px; }
+.connected-lamps .lamp-button:focus-visible { outline: 3px solid #087b7f; outline-offset: 4px; }
+.connected-lamps .lamp-number { font-family: "Computer Modern Bold", serif; font-size: 19px; line-height: 1.15; }
+.connected-lamps .lamp-state { font-family: sans-serif; font-size: 9px; line-height: 1.2; }
+.connected-lamps .lamps-stats { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 8px; margin: 18px 0 0; padding: 12px 0; border-block: 1px solid #dce1d8; text-align: center; }
+.connected-lamps .lamps-stats dt { font-size: 14px; }
+.connected-lamps .lamps-stats dd { margin: 2px 0 0; font-size: 23px; line-height: 1.3; }
+.connected-lamps .lamps-status { min-height: 1.65em; margin: 12px 0; font-size: 15px; }
+.connected-lamps .lamps-status[data-complete="true"] { color: #6d5214; font-weight: bold; }
+.connected-lamps .lamps-actions button { min-width: 92px; }
+@media (max-width: 520px) {
+    .connected-lamps { padding: 12px; }
+    .connected-lamps .lamps-settings { align-items: flex-start; }
+    .connected-lamps .lamps-instruction { font-size: 14px; }
+    .connected-lamps .lamps-stats dt { font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .connected-lamps .lamp-button, .connected-lamps .lamps-board { transition: none; }
+}
