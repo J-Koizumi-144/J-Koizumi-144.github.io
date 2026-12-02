@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/12/02: no three equal piles. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/12/02</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="three-piles.css" type="text/css">
+    <script type="module" src="three-piles.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-12-02" aria-current="page">2026/12/02</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/12/02</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+        <section class="paper problem-statement" lang="en" aria-labelledby="english">
+        <h2 id="english">English</h2>
+        <p>A finite number of coins are divided into nonempty piles.
+In one move, take one coin from each pile and put all the collected coins together to form a new pile.
+Discard any empty piles.</p>
+        <p>Prove that, after sufficiently many moves, no three piles ever have the same number of coins.</p>
+    </section>
+
+        <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+        <h2 id="japanese">日本語</h2>
+        <p>何枚かのコインを，空でないいくつかの山に分ける．
+1回の操作では，各山から1枚ずつ取り，取り出したコインをまとめて新しい山を作る．
+空になった山はなくす．</p>
+        <p>この操作を繰り返すと，ある時点以降は常に，同じ枚数の山が三つ以上存在しなくなることを示せ．</p>
+    </section>
+
+        <section aria-labelledby="try-it">
+        <h2 id="try-it">Try it</h2>
+        <noscript><p>Enable JavaScript to try the puzzle. <span lang="ja">操作するにはJavaScriptを有効にしてください．</span></p></noscript>
+        <div id="three-piles" class="coin-game three-piles" lang="en" hidden>
+            <div class="game-settings piles-settings">
+                <button type="button" id="piles-random" data-copy="random">Random piles</button>
+                <label><span data-copy="language">言語</span>
+                    <select id="piles-language" aria-label="Language / 言語">
+                        <option value="en" lang="en">English</option>
+                        <option value="ja" lang="ja">日本語</option>
+                    </select>
+                </label>
+            </div>
+            <dl class="piles-stats">
+                <div><dt data-copy="coins">Coins</dt><dd id="piles-total"></dd></div>
+                <div><dt data-copy="piles">Piles</dt><dd id="piles-count"></dd></div>
+                <div><dt data-copy="moves">Moves</dt><dd id="piles-moves"></dd></div>
+            </dl>
+            <div class="piles-board" id="piles-board" role="group" aria-label="Coin piles"></div>
+            <div class="game-actions piles-actions">
+                <button type="button" id="piles-step" class="piles-primary" data-copy="step">Move</button>
+                <button type="button" id="piles-undo" data-copy="undo" disabled>Undo</button>
+                <button type="button" id="piles-reset" data-copy="reset" disabled>Reset</button>
+            </div>
+            <p id="piles-status" class="piles-status" role="status" aria-live="polite" aria-atomic="true"></p>
+        </div>
+    </section>
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation">
+        <a href="2026-12-01.html" rel="prev">&larr; 2026/12/01</a>
+        <a href="../daily_math_puzzle.html">All Problems</a>
+    </nav>
+</body>
+</html>
