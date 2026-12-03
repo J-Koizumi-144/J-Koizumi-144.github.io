@@ -1,0 +1,73 @@
+.domino-balance { line-height: 1.65; }
+.domino-balance .balance-guide { font-size: 15px; margin: 18px 0 0; }
+.domino-balance .game-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.domino-balance .game-stats dd { font-variant-numeric: tabular-nums; }
+.domino-balance .balance-swatch {
+    display: inline-block; width: 12px; height: 12px; margin-right: 5px;
+    border: 1px solid #999; vertical-align: -1px; background: white;
+}
+.domino-balance .balance-swatch.gray { background: #e2e2e2; }
+.domino-balance .balance-board {
+    display: grid;
+    grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
+    grid-template-rows: repeat(var(--rows), minmax(0, 1fr));
+    width: min(100%, calc(var(--columns) * 64px));
+    aspect-ratio: var(--columns) / var(--rows);
+    margin: 22px auto;
+    border: 1px solid #929797;
+    box-sizing: border-box;
+    isolation: isolate;
+}
+.domino-balance .balance-cell,
+.domino-balance .balance-cell:not(:disabled):hover {
+    position: relative;
+    z-index: 1;
+    display: flex; align-items: center; justify-content: center;
+    width: 100%; height: 100%; min-width: 0; min-height: 0;
+    padding: 0; border: 0; border-radius: 0;
+    box-shadow: inset 0 0 0 0.5px #c4c4c4;
+    background: #fff; color: #175e60;
+    font: 18px/1 sans-serif;
+    touch-action: manipulation;
+}
+.domino-balance .balance-cell.gray,
+.domino-balance .balance-cell.gray:not(:disabled):hover { background: #e2e2e2; }
+.domino-balance .balance-cell.pending::after {
+    content: ''; position: absolute; inset: 5px;
+    border: 2px dashed #087b7f; border-radius: 3px; pointer-events: none;
+}
+.domino-balance .balance-cell:focus-visible {
+    outline: 2px solid #087b7f; outline-offset: -6px; z-index: 3;
+}
+.domino-balance .balance-domino {
+    z-index: 2; margin: 3px; border: 2px solid #4d5555;
+    border-radius: 6px; pointer-events: none;
+}
+.domino-balance .balance-domino.selected {
+    border: 3px solid #087b7f; box-shadow: 0 0 0 1px #087b7f;
+}
+.domino-balance .balance-selection-mark {
+    position: absolute; top: 7px; left: 7px; font: bold 13px/1 sans-serif;
+}
+.domino-balance .balance-random:not(:disabled) {
+    color: #fff; background: #087b7f; border-color: #087b7f;
+}
+.domino-balance .balance-random:not(:disabled):hover { background: #066165; }
+.domino-balance .balance-message { margin: 16px 0 4px; min-height: 1.65em; }
+.domino-balance .balance-status { margin: 0 0 16px; min-height: 1.65em; }
+.domino-balance .balance-status[data-state="complete"] { color: #08666a; }
+.domino-balance .balance-status[data-state="blocked"] { color: #8a3d20; }
+@media (max-width: 520px) {
+    .domino-balance { padding: 14px 8px; }
+    .domino-balance .game-settings { gap: 10px 14px; }
+    .domino-balance .game-settings label { font-size: 15px; }
+    .domino-balance .game-stats dt {
+        font-size: 13px; line-height: 1.5; min-height: 3.2em;
+        display: flex; flex-direction: column; align-items: center; justify-content: flex-end;
+    }
+    .domino-balance .game-stats dd { font-size: 23px; }
+    .domino-balance .balance-swatch { display: block; margin: 0 auto 4px; }
+    .domino-balance .game-actions { gap: 8px; }
+    .domino-balance .game-actions button { padding: 6px 10px; }
+    .domino-balance .balance-random { flex-basis: 100%; }
+}
