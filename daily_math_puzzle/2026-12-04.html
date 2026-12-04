@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/12/04: newspaper delivery in at most three roads. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/12/04</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="newspaper-delivery.css" type="text/css">
+    <script type="module" src="newspaper-delivery.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-12-04" aria-current="page">2026/12/04</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/12/04</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+        <section class="paper problem-statement" lang="en" aria-labelledby="english">
+            <h2 id="english">English</h2>
+            <p>Alice and Bob live in a village with several houses and roads connecting them, so that every house can be reached from every other house by following roads.
+A courier wants to start at Alice's house, deliver one copy of a newspaper to each house, and make the final delivery at Bob's house.
+The courier wants to travel along at most three roads between consecutive deliveries.
+The courier may pass through a house without making a delivery and may travel along the same road more than once.
+Prove that such a delivery route always exists.</p>
+        </section>
+
+        <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+            <h2 id="japanese">日本語</h2>
+            <p>アリスとボブが住む村にはいくつかの家と，家どうしを結ぶ道があり，どの家からどの家へも道をたどって行ける．
+アリスの家から出発し，すべての家に新聞を1部ずつ配達して，最後にボブの家で配達を終えたい．
+ただし，ある家に配達してから次の家に配達するまでに通る道は3本以下にしたい．
+途中で通る家では配達しなくてもよく，同じ道を何度通ってもよい．
+このような配達が必ずできることを示せ．</p>
+        </section>
+
+        <section aria-labelledby="try-it">
+            <h2 id="try-it">Try it</h2>
+            <noscript><p>Enable JavaScript to try the puzzle. <span lang="ja">操作するにはJavaScriptを有効にしてください．</span></p></noscript>
+            <div id="newspaper-delivery" class="coin-game" lang="en" hidden>
+                <div class="delivery-settings">
+                    <label><span data-copy="houses">Houses</span><select id="delivery-count"><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option selected>9</option><option>10</option><option>11</option><option>12</option></select></label>
+                    <button id="delivery-new" type="button" data-copy="newMap">New map</button>
+                    <label class="delivery-language"><span data-copy="language">言語</span><select id="delivery-language" aria-label="Language / 言語"><option value="en" lang="en">English</option><option value="ja" lang="ja">日本語</option></select></label>
+                </div>
+                <div class="delivery-endpoints">
+                    <label><span data-copy="alice">Alice's house</span><select id="delivery-alice"></select></label>
+                    <label><span data-copy="bob">Bob's house</span><select id="delivery-bob"></select></label>
+                </div>
+                <p class="delivery-guide" id="delivery-guide"></p>
+                <dl class="delivery-stats">
+                    <div><dt data-copy="delivered">Delivered</dt><dd id="delivery-progress"></dd></div>
+                    <div><dt data-copy="current">Current house</dt><dd id="delivery-current"></dd></div>
+                    <div><dt data-copy="roads">Roads</dt><dd id="delivery-distance"></dd></div>
+                </dl>
+                <div class="delivery-board" id="delivery-board" role="group" aria-describedby="delivery-keys">
+                    <svg class="delivery-roads" id="delivery-roads" aria-hidden="true"></svg>
+                    <div id="delivery-houses"></div>
+                </div>
+                <span id="delivery-keys" class="delivery-sr" data-copy="keys"></span>
+                <p class="delivery-legend" data-copy="legend"></p>
+                <p class="delivery-route" id="delivery-route"></p>
+                <p class="delivery-status" id="delivery-status" role="status" aria-live="polite" aria-atomic="true"></p>
+                <div class="delivery-actions">
+                    <button id="delivery-road" class="delivery-primary" type="button" hidden disabled></button>
+                    <button id="delivery-undo" type="button" data-copy="undo" disabled>Undo</button>
+                    <button id="delivery-reset" type="button" data-copy="reset" disabled>Reset</button>
+                </div>
+                <ol id="delivery-order" class="delivery-order"></ol>
+                <button id="delivery-edit" class="delivery-editor-toggle" type="button" aria-pressed="false"></button>
+            </div>
+        </section>
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation">
+        <a href="2026-12-03.html" rel="prev">&larr; 2026/12/03</a>
+        <a href="../daily_math_puzzle.html">All Problems</a>
+    </nav>
+</body>
+</html>
