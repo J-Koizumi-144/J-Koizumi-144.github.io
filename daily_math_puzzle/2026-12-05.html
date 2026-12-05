@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/12/05: colouring cards with symbols. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/12/05</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="symbol-cards.css" type="text/css">
+    <script type="module" src="symbol-cards.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-12-05" aria-current="page">2026/12/05</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/12/05</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+        <section class="paper problem-statement" lang="en" aria-labelledby="english">
+            <h2 id="english">English</h2>
+            <p>There are finitely many cards, each bearing exactly two different symbols.
+Every symbol appears on exactly three cards.
+Each card is to be coloured either red or blue.</p>
+            <p>Prove that the cards can be coloured so that, for every symbol, the numbers of red cards and blue cards bearing that symbol differ by exactly one.</p>
+        </section>
+
+        <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+            <h2 id="japanese">日本語</h2>
+            <p>何枚かの札があり，各札には異なる2種類の印が付いている．
+どの印もちょうど3枚の札に付いている．
+すべての札を1枚ずつ赤か青に塗る．</p>
+            <p>どの印についても，その印の付いた赤い札の枚数と青い札の枚数の差が1になるように塗れることを示せ．</p>
+        </section>
+
+        <section aria-labelledby="try-it">
+            <h2 id="try-it">Try it</h2>
+            <noscript><p>Enable JavaScript to try the puzzle. <span lang="ja">操作するにはJavaScriptを有効にしてください．</span></p></noscript>
+            <div id="symbol-cards" class="coin-game" lang="en" hidden>
+                <div class="symbol-settings">
+                    <label><span data-copy="cards">Cards</span><select id="symbol-count"><option value="6">6</option><option value="9" selected>9</option><option value="12">12</option></select></label>
+                    <button id="symbol-new" type="button" data-copy="newPattern">New pattern</button>
+                    <label class="symbol-language"><span data-copy="language">言語</span><select id="symbol-language" aria-label="Language / 言語"><option value="en" lang="en">English</option><option value="ja" lang="ja">日本語</option></select></label>
+                </div>
+                <p class="symbol-guide" data-copy="guide">Select a card, then choose red or blue.</p>
+                <div class="symbol-palette">
+                    <button id="symbol-red" class="symbol-paint symbol-paint-red" type="button" data-copy="red" disabled>Red</button>
+                    <button id="symbol-blue" class="symbol-paint symbol-paint-blue" type="button" data-copy="blue" disabled>Blue</button>
+                    <span id="symbol-selection" class="symbol-selection"></span>
+                </div>
+                <div id="symbol-board" class="symbol-board" role="group"></div>
+                <div class="symbol-progress"><span id="symbol-coloured"></span><span id="symbol-balanced"></span></div>
+                <div id="symbol-tallies" class="symbol-tallies" role="list"></div>
+                <p id="symbol-status" class="symbol-status" role="status" aria-live="polite" aria-atomic="true"></p>
+                <div class="symbol-actions">
+                    <button id="symbol-undo" type="button" data-copy="undo" disabled>Undo</button>
+                    <button id="symbol-reset" type="button" data-copy="reset" disabled>Reset</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation">
+        <a href="2026-12-04.html" rel="prev">&larr; 2026/12/04</a>
+        <a href="../daily_math_puzzle.html">All Problems</a>
+    </nav>
+</body>
+</html>
