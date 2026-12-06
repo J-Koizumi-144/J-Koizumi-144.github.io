@@ -1,0 +1,41 @@
+#stone-strings { --string: #e18418; --accent: #087b7f; font-family: "Computer Modern", "Hiragino Kaku Gothic ProN", sans-serif; }
+#stone-strings[hidden] { display: none; }
+#stone-strings *, #stone-strings *::before, #stone-strings *::after { box-sizing: border-box; }
+#stone-strings .stone-settings, #stone-strings .stone-settings label { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+#stone-strings .stone-settings { gap: 12px 16px; }
+#stone-strings .stone-language { margin-left: auto; }
+#stone-strings select { appearance: none; padding-right: 30px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='%23444' stroke-width='1.5'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 8px center; }
+#stone-strings .stone-guide { margin: 16px 0 12px; font-size: 16px; }
+#stone-strings .stone-toolbar { position: sticky; top: 6px; z-index: 4; background: #fcfcfc; padding: 8px 0; }
+#stone-strings .stone-actions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; max-width: 390px; }
+#stone-strings .stone-actions button { padding: 6px 4px; font-size: 15px; }
+#stone-strings #stone-swap:not(:disabled) { color: white; background: #087b7f; border-color: #087b7f; }
+#stone-strings #stone-swap:not(:disabled):hover { background: #076a6d; }
+#stone-strings .stone-board { position: relative; width: 100%; height: clamp(420px, 62vw, 470px); margin: 10px 0 14px; background: #fff; border: 1px solid #ddd; border-radius: 6px; touch-action: pan-y; }
+#stone-strings .stone-lines { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+#stone-strings .stone-line { stroke: var(--string); stroke-width: 3; vector-effect: non-scaling-stroke; }
+#stone-strings .stone-line[data-selected="true"] { stroke: #b86408; stroke-width: 4; }
+#stone-strings .stone-crossing { fill: #fff; stroke: #71513a; stroke-width: 2; }
+#stone-strings .stone-button { position: absolute; z-index: 1; transform: translate(-50%, -50%); width: 60px; height: 54px; min-height: 44px; padding: 0; border: 0; border-radius: 9px; background: transparent; touch-action: pan-y; }
+#stone-strings .stone-button:not(:disabled):hover { background: transparent; filter: brightness(1.06); }
+#stone-strings .stone-rock { width: 100%; height: 100%; overflow: visible; display: block; }
+#stone-strings .stone-button[aria-pressed="true"] { outline: 2px solid var(--accent); outline-offset: 2px; background: #e5f5f3; }
+#stone-strings .stone-tick { display: none; position: absolute; top: -7px; right: -6px; width: 18px; height: 18px; line-height: 18px; background: #087b7f; color: #fff; border-radius: 50%; font-size: 13px; }
+#stone-strings .stone-button[aria-pressed="true"] .stone-tick { display: block; }
+#stone-strings[data-complete="true"] .stone-rock { filter: drop-shadow(0 0 4px #a2cf27) drop-shadow(0 0 10px #b8e445); }
+#stone-strings[data-complete="true"] .stone-button::before { content: ""; position: absolute; z-index: -1; inset: -4px; border: 2px solid #96b92b; border-radius: 45%; background: #eeffc855; box-shadow: 0 0 12px 5px #bde45599; pointer-events: none; }
+#stone-strings .stone-progress { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 18px; font-size: 16px; }
+#stone-strings .stone-mark-label { display: flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; cursor: pointer; }
+#stone-strings input[type="checkbox"] { width: 18px; height: 18px; margin: 0; accent-color: #087b7f; }
+#stone-strings .stone-status { margin: 8px 0 0; min-height: 1.65em; font-size: 16px; }
+#stone-strings[data-complete="true"] .stone-status { color: #4b6b25; font-weight: bold; }
+#stone-strings :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+@media (max-width: 520px) {
+    #stone-strings { padding: 12px; }
+    #stone-strings .stone-language { margin-left: 0; }
+    #stone-strings .stone-settings { gap: 10px 12px; }
+    #stone-strings .stone-button { width: 44px; height: 44px; }
+    #stone-strings .stone-actions { gap: 6px; }
+    #stone-strings .stone-actions button { font-size: 14px; }
+    #stone-strings .stone-board { height: 420px; }
+}
