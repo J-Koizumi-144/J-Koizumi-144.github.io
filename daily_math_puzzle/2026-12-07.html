@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/12/07: assorted sweets. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/12/07</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="sweet-bags.css" type="text/css">
+    <script type="module" src="sweet-bags.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-12-07" aria-current="page">2026/12/07</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/12/07</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+        <section class="paper problem-statement" lang="en" aria-labelledby="english">
+        <h2 id="english">English</h2>
+        <p>Let \(m,n\) be integers with \(m,n\geq2\).
+There are \(n\) sweets of each of \(m\) types.
+Within each type, the difference between the heaviest and lightest sweets is at most 10 grams.
+Divide all the sweets among \(n\) bags, putting exactly one sweet of each type into each bag.</p>
+        <p>Prove that this can be done so that the total weights of the contents of any two bags differ by at most 10 grams.</p>
+    </section>
+        <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+        <h2 id="japanese">日本語</h2>
+        <p>\(m,n\) を2以上の整数とする．
+\(m\) 種類の菓子が，それぞれ \(n\) 個ずつある．
+同じ種類の中では，最も重いものと最も軽いものの重さの差は10g以下である．
+これらを \(n\) 個の袋に分け，各袋に各種類の菓子を1個ずつ入れる．</p>
+        <p>入れ方を工夫すれば，どの2袋についても，中身の重さの差を10g以下にできることを示せ．</p>
+    </section>
+        <section aria-labelledby="try-it">
+            <h2 id="try-it">Try it</h2>
+            <noscript><p>Enable JavaScript to try the puzzle. <span lang="ja">操作するにはJavaScriptを有効にしてください．</span></p></noscript>
+            <div id="sweet-bags" class="coin-game" lang="en" hidden>
+                <div class="sweet-settings">
+                    <label><span data-copy="types">Types</span><select id="sweet-types"><option>2</option><option selected>3</option><option>4</option><option>5</option></select></label>
+                    <label><span data-copy="bags">Bags</span><select id="sweet-count"><option>2</option><option>3</option><option selected>4</option><option>5</option></select></label>
+                    <label class="sweet-language"><span data-copy="language">言語</span><select id="sweet-language" aria-label="Language / 言語"><option value="en" lang="en">English</option><option value="ja" lang="ja">日本語</option></select></label>
+                </div>
+                <p class="sweet-guide" data-copy="guide">Drag a sweet into a bag, or select a sweet and then a bag.</p>
+                <div class="sweet-actions">
+                    <button id="sweet-undo" type="button" data-copy="undo" disabled>Undo</button>
+                    <button id="sweet-reset" type="button" data-copy="reset" disabled>Reset</button>
+                    <button id="sweet-new" type="button" data-copy="newPuzzle">New weights</button>
+                </div>
+                <dl class="sweet-stats">
+                    <div><dt data-copy="difference">Largest difference</dt><dd id="sweet-difference"></dd></div>
+                    <div><dt data-copy="moves">Packed</dt><dd id="sweet-moves">0</dd></div>
+                </dl>
+                <div id="sweet-board" class="sweet-board" role="group" aria-describedby="sweet-status"></div>
+                <p id="sweet-status" class="sweet-status" role="status" aria-live="polite" aria-atomic="true"></p>
+            </div>
+        </section>
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation">
+        <a href="2026-12-06.html" rel="prev">&larr; 2026/12/06</a>
+        <a href="../daily_math_puzzle.html">All Problems</a>
+    </nav>
+</body>
+</html>
