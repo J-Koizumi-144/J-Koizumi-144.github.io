@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/12/08: circular rooms. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/12/08</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="circular-rooms.css" type="text/css">
+    <script type="module" src="circular-rooms.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-12-08" aria-current="page">2026/12/08</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/12/08</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+        <section class="paper problem-statement" lang="en" aria-labelledby="english">
+        <h2 id="english">English</h2>
+        <p>There are \(n\geq2\) rooms arranged in a circle, numbered \(1,2,\ldots,n\) clockwise.
+Initially, each room contains one token.
+You may perform either of the following operations any number of times:</p>
+        <ul><li>Move every token one room clockwise.</li><li>Move all tokens in room \(n\) to room \(1\), leaving all other tokens in place.</li></ul>
+        <p>Find, in terms of \(n\), the minimum number of operations needed to gather all the tokens in a single room.
+You may choose which room to gather them in.</p>
+    </section>
+        <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+        <h2 id="japanese">日本語</h2>
+        <p>\(n\geq2\) 個の部屋が円形に並び，時計回りに \(1,2,\ldots,n\) と番号が付いている．
+初め，各部屋には駒が1個ずつある．
+次の二つの操作を何回でも行える．</p>
+        <ul><li>すべての駒を，時計回りに隣の部屋へ移す．</li><li>部屋 \(n\) にある駒をすべて部屋 \(1\) へ移し，ほかの駒は動かさない．</li></ul>
+        <p>すべての駒を一つの部屋に集めるのに必要な操作回数の最小値を，\(n\) を用いて表せ．
+集める部屋は自由に選べる．</p>
+    </section>
+        <section aria-labelledby="try-it">
+            <h2 id="try-it">Try it</h2>
+            <noscript><p>Enable JavaScript to try the puzzle. <span lang="ja">操作するにはJavaScriptを有効にしてください．</span></p></noscript>
+            <div id="circular-rooms" class="coin-game" lang="en" hidden>
+                <div class="rooms-settings">
+                    <label><span data-copy="rooms">Rooms</span><select id="rooms-count"><option>2</option><option>3</option><option>4</option><option>5</option><option selected>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option></select></label>
+                    <label><span data-copy="language">言語</span><select id="rooms-language" aria-label="Language / 言語"><option value="en" lang="en">English</option><option value="ja" lang="ja">日本語</option></select></label>
+                </div>
+                <div class="rooms-primary">
+                    <button id="rooms-rotate" type="button" data-copy="rotate">↻ All one room clockwise</button>
+                    <button id="rooms-merge" type="button">6 → 1: move all tokens</button>
+                </div>
+                <svg id="rooms-board" class="rooms-board" viewBox="0 0 600 600" role="group" aria-describedby="rooms-status"></svg>
+                <dl class="rooms-stats">
+                    <div><dt data-copy="moves">Moves</dt><dd id="rooms-moves">0</dd></div>
+                    <div><dt data-copy="occupied">Occupied rooms</dt><dd id="rooms-occupied">6</dd></div>
+                </dl>
+                <div class="rooms-secondary">
+                    <button id="rooms-undo" type="button" data-copy="undo" disabled>Undo</button>
+                    <button id="rooms-reset" type="button" data-copy="reset" disabled>Reset</button>
+                </div>
+                <p id="rooms-status" class="rooms-status" role="status" aria-live="polite" aria-atomic="true"></p>
+            </div>
+        </section>
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation">
+        <a href="2026-12-07.html" rel="prev">&larr; 2026/12/07</a>
+        <a href="../daily_math_puzzle.html">All Problems</a>
+    </nav>
+</body>
+</html>
