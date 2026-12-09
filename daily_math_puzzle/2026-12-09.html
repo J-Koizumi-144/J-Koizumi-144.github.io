@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/12/09: symmetric coins. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/12/09</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="symmetric-coins.css" type="text/css">
+    <script type="module" src="symmetric-coins.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-12-09" aria-current="page">2026/12/09</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/12/09</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+        <section class="paper problem-statement" lang="en" aria-labelledby="english">
+            <h2 id="english">English</h2>
+            <p>An odd number of coins are arranged in a row.
+In one move, you may flip two adjacent coins that show the same face.
+Prove that, whatever the initial arrangement, you can obtain a sequence of heads and tails that reads the same from left to right as from right to left.</p>
+        </section>
+
+        <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+            <h2 id="japanese">日本語</h2>
+            <p>奇数枚のコインが一列に置かれている．どのような表裏の並びからでも，同じ面を向いた隣り合う2枚を同時に裏返す操作を繰り返して，左右対称な並びにできることを示せ．</p>
+        </section>
+
+        <section aria-labelledby="try-it">
+        <h2 id="try-it">Try it</h2>
+        <noscript><p>Enable JavaScript to try the puzzle. <span lang="ja">操作するにはJavaScriptを有効にしてください．</span></p></noscript>
+        <div id="symmetric-coins" class="coin-game symmetric-coins" lang="en" hidden>
+            <div class="game-settings coins-settings">
+                <label><span data-copy="count">Coins</span>
+                    <select id="coins-count"><option>1</option><option>3</option><option>5</option><option selected>7</option><option>9</option></select>
+                </label>
+                <label><span data-copy="language">言語</span>
+                    <select id="coins-language"><option value="en" lang="en">English</option><option value="ja" lang="ja">日本語</option></select>
+                </label>
+            </div>
+            <p id="coins-instruction" class="coins-instruction"></p>
+            <div id="coins-board" class="coins-board" role="group"></div>
+            <div class="coins-meta">
+                <span class="coins-moves"><span data-copy="moves">Moves</span>: <span id="coins-moves">0</span></span>
+            </div>
+            <p id="coins-status" class="coins-status" role="status" aria-live="polite" aria-atomic="true"></p>
+            <div class="game-actions coins-actions">
+                <button type="button" id="coins-flip" class="coins-primary" data-copy="flip" disabled>Flip selected pair</button>
+                <button type="button" id="coins-undo" data-copy="undo" disabled>Undo</button>
+                <button type="button" id="coins-reset" data-copy="reset" disabled>Reset</button>
+            </div>
+            <div class="game-actions coins-actions coins-secondary">
+                <button type="button" id="coins-random" data-copy="random">Random arrangement</button>
+            </div>
+        </div>
+    </section>
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation">
+        <a href="2026-12-08.html" rel="prev">&larr; 2026/12/08</a>
+        <a href="../daily_math_puzzle.html">All Problems</a>
+    </nav>
+</body>
+</html>
