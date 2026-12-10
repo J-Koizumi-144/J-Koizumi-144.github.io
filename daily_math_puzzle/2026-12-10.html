@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/12/10: string reversal. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/12/10</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="string-reversal.css" type="text/css">
+    <script type="module" src="string-reversal.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-12-10" aria-current="page">2026/12/10</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/12/10</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+    <section class="paper problem-statement" lang="en" aria-labelledby="english">
+        <h2 id="english">English</h2>
+        <p>Starting with the string <code>AABBAABBAABB</code>, you may perform the following operation any number of times:</p>
+        <p>Choose a contiguous segment whose first and last characters are the same, and reverse that segment.</p>
+        <p>How many distinct strings can be obtained, including the initial string?</p>
+    </section>
+    <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+        <h2 id="japanese">日本語</h2>
+        <p>文字列 <code>AABBAABBAABB</code> に，次の操作を何回でも行える．</p>
+        <p>先頭と末尾が同じ文字であるような連続した部分を選び，その部分を逆順にする．</p>
+        <p>作れる文字列は，最初の文字列も含めて何通りあるか．</p>
+    </section>
+    <section aria-labelledby="try-it">
+        <h2 id="try-it">Try it</h2>
+        <noscript><p>Enable JavaScript to try the puzzle. <span lang="ja">操作するにはJavaScriptを有効にしてください．</span></p></noscript>
+        <div id="string-reversal" class="coin-game string-reversal" lang="en" hidden>
+            <div class="game-settings reversal-settings">
+                <label><span data-copy="language">言語</span>
+                    <select id="reversal-language"><option value="en" lang="en">English</option><option value="ja" lang="ja">日本語</option></select>
+                </label>
+            </div>
+            <p class="reversal-instruction" data-copy="instruction">Select the two ends of a segment, then press Reverse.</p>
+            <p class="reversal-current"><code id="reversal-current">AABBAABBAABB</code></p>
+            <div id="reversal-board" class="reversal-board" role="group" aria-describedby="reversal-status"></div>
+            <p id="reversal-status" class="reversal-status" role="status" aria-live="polite" aria-atomic="true"></p>
+            <div class="game-actions reversal-actions">
+                <button id="reversal-apply" class="reversal-primary" type="button" data-copy="reverse" disabled>Reverse</button>
+                <button id="reversal-clear" type="button" data-copy="clear" disabled>Clear selection</button>
+                <button id="reversal-undo" type="button" data-copy="undo" disabled>Undo</button>
+                <button id="reversal-reset" type="button" data-copy="reset" disabled>Reset</button>
+            </div>
+            <dl class="reversal-stats">
+                <div><dt data-copy="moves">Moves</dt><dd id="reversal-moves">0</dd></div>
+                <div><dt data-copy="distinct">Distinct strings</dt><dd id="reversal-count">1</dd></div>
+            </dl>
+            <details class="reversal-found">
+                <summary data-copy="recorded">Recorded strings</summary>
+                <p class="reversal-note" data-copy="note">Includes the initial string. Undo also restores this record.</p>
+                <ol id="reversal-list"></ol>
+            </details>
+        </div>
+    </section>
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation">
+        <a href="2026-12-09.html" rel="prev">&larr; 2026/12/09</a>
+        <a href="../daily_math_puzzle.html">All Problems</a>
+    </nav>
+</body>
+</html>
