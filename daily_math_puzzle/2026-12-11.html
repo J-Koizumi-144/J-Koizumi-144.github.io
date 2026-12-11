@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/12/11: rotating squares. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/12/11</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="rotating-squares.css" type="text/css">
+    <script type="module" src="rotating-squares.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-12-11" aria-current="page">2026/12/11</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/12/11</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+    <section class="paper problem-statement" lang="en" aria-labelledby="english">
+        <h2 id="english">English</h2>
+        <p>Write the numbers \(1,2,\ldots,9\), each exactly once, in the nine cells of a \(3\times3\) grid.
+In one move, choose a \(2\times2\) square within the grid and rotate the numbers in its four cells \(90\) degrees clockwise.
+Prove that, from any initial arrangement, a sequence of these moves can arrange the numbers so that, reading each row from left to right, the top row is \(1,2,3\), the middle row is \(4,5,6\), and the bottom row is \(7,8,9\).</p>
+    </section>
+    <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+        <h2 id="japanese">日本語</h2>
+        <p>\(3\times3\) の方眼の9マスに，\(1,2,\ldots,9\) を一つずつ書く．
+1回の操作では，方眼内の \(2\times2\) の正方形を一つ選び，その4マスの数を時計回りに90度回転させる．
+どのような配置から始めても，この操作を繰り返して，上から1行目には左から \(1,2,3\)，2行目には \(4,5,6\)，3行目には \(7,8,9\) が並ぶようにできることを示せ．</p>
+    </section>
+    <section aria-labelledby="try-it">
+        <h2 id="try-it">Try it</h2>
+        <noscript><p>Enable JavaScript to play. <span lang="ja">操作するにはJavaScriptを有効にしてください．</span></p></noscript>
+        <div id="rotating-squares" class="coin-game rotating-squares" lang="en" hidden>
+            <div class="game-settings rotation-settings">
+                <label><span data-copy="language">言語</span>
+                    <select id="rotation-language" aria-label="Language / 言語">
+                        <option value="en" lang="en">English</option><option value="ja" lang="ja">日本語</option>
+                    </select>
+                </label>
+            </div>
+            <p class="rotation-instruction" data-copy="instruction">Click the centre of a small square to rotate it clockwise.</p>
+            <div id="rotation-board" class="rotation-board" role="group" aria-describedby="rotation-description">
+                <div id="rotation-highlight" class="rotation-highlight" aria-hidden="true"></div>
+            </div>
+            <p id="rotation-description" class="rotation-sr-only"></p>
+            <p id="rotation-status" class="rotation-status" role="status" aria-live="polite" aria-atomic="true"></p>
+            <div class="game-actions rotation-actions">
+                <button id="rotation-undo" type="button" disabled>Undo</button>
+                <button id="rotation-reset" type="button" disabled>Reset</button>
+                <button id="rotation-shuffle" type="button">Shuffle</button>
+                <button id="rotation-edit" type="button" aria-pressed="false">Edit layout</button>
+            </div>
+        </div>
+    </section>
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation">
+        <a href="2026-12-10.html" rel="prev">&larr; 2026/12/10</a>
+        <a href="../daily_math_puzzle.html">All Problems</a>
+    </nav>
+</body>
+</html>

@@ -1,0 +1,59 @@
+.rotating-squares { line-height: 1.65; }
+.rotating-squares [hidden] { display: none !important; }
+.rotating-squares .rotation-settings { justify-content: flex-end; }
+.rotating-squares .rotation-instruction { margin: 14px 0 16px; }
+.rotating-squares .rotation-board {
+    position: relative; width: min(100%, 390px); aspect-ratio: 1;
+    margin: 0 auto; box-sizing: border-box; border: 1px solid #9b9b95;
+    border-radius: 4px; background-color: #f8f7f3;
+    background-image: linear-gradient(to right, transparent calc(100% - 1px), #cbc9c1 0), linear-gradient(to bottom, transparent calc(100% - 1px), #cbc9c1 0);
+    background-size: calc(100% / 3) calc(100% / 3);
+    isolation: isolate;
+    transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+.rotating-squares .rotation-board[data-complete="true"] {
+    border-color: #e5bd00;
+    box-shadow: 0 0 0 3px #ffd62a, 0 0 20px 5px #ffd62a88;
+}
+.rotating-squares .rotation-highlight {
+    position: absolute; width: calc(200% / 3); height: calc(200% / 3);
+    box-sizing: border-box; border: 2px solid #087b7f; background: #087b7f0c;
+    pointer-events: none; z-index: 1; opacity: 0;
+}
+.rotating-squares .rotation-highlight[data-visible="true"] { opacity: 1; }
+.rotating-squares .rotation-number {
+    position: absolute; display: flex; justify-content: center; align-items: center;
+    transform: translate(-50%, -50%); width: 20%; height: 20%;
+    padding: 0; min-height: 0; border: 1px solid transparent; border-radius: 50%;
+    font-family: "Computer Modern", serif; font-size: clamp(27px, 7vw, 43px);
+    line-height: 1; font-variant-numeric: tabular-nums;
+    color: #333; background: #eeece4; z-index: 2;
+    pointer-events: none; cursor: default;
+}
+.rotating-squares .rotation-number[data-moving="true"] { background: #d6efed; border-color: #74b6b5; z-index: 3; }
+.rotating-squares .rotation-turn {
+    position: absolute; display: flex; align-items: center; justify-content: center;
+    width: 44px; height: 44px; min-height: 44px; padding: 0;
+    transform: translate(-50%, -50%); border-radius: 50%;
+    border: 1px solid #7fa8a7; background: #fcfcfc; color: #08666a;
+    font-family: sans-serif; font-size: 27px; line-height: 1; z-index: 4;
+    box-shadow: 0 1px 3px #00000015; touch-action: manipulation;
+}
+.rotating-squares .rotation-turn[data-active="true"],
+.rotating-squares .rotation-turn:not(:disabled):hover { background: #d6efed; border-color: #087b7f; }
+.rotating-squares .rotation-turn[aria-disabled="true"] { cursor: wait; }
+.rotating-squares .rotation-turn:focus-visible { outline: 3px solid #087b7f; outline-offset: 3px; }
+.rotating-squares[data-editing="true"] .rotation-number { pointer-events: auto; cursor: pointer; border-color: #b6b4ab; }
+.rotating-squares[data-editing="true"] .rotation-number[aria-pressed="true"] { background: #cce9e7; border: 2px solid #087b7f; }
+.rotating-squares .rotation-status { min-height: 1.65em; margin: 16px 0; text-align: center; font-variant-numeric: tabular-nums; }
+.rotating-squares .rotation-status[data-complete="true"] { color: #08666a; font-weight: bold; }
+.rotating-squares .rotation-actions { justify-content: center; gap: 8px; }
+.rotating-squares .rotation-actions button { flex: 0 1 auto; }
+.rotating-squares .rotation-actions button[aria-pressed="true"] { color: #fff; background: #087b7f; border-color: #087b7f; }
+.rotating-squares .rotation-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 430px) {
+    .rotating-squares .rotation-actions button { flex: 1 1 40%; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .rotating-squares .rotation-board { transition: none; }
+}
