@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/12/12: packing counters. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/12/12</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="packing-counters.css" type="text/css">
+    <script type="module" src="packing-counters.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-12-12" aria-current="page">2026/12/12</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/12/12</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+    <section class="paper problem-statement" lang="en" aria-labelledby="english">
+        <h2 id="english">English</h2>
+        <p>Place identical counters on a \(3\times3\) grid, with at most one counter in each cell.
+Consider the following two operations:</p>
+        <ul><li>A: Pack the counters in each row against the left edge with no gaps.</li><li>B: Pack the counters in each column against the bottom edge with no gaps.</li></ul>
+        <p>How many initial configurations give exactly the same occupied cells after performing A followed by B as after performing B followed by A, starting from the same initial configuration?
+Include the configuration with no counters.</p>
+    </section>
+    <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+        <h2 id="japanese">日本語</h2>
+        <p>\(3\times3\) の方眼に，同じ駒を1マスに1個まで置く．
+次の二つの操作を考える：</p>
+        <ul><li>A：各行の駒を左端へすき間なく詰める．</li><li>B：各列の駒を下端へすき間なく詰める．</li></ul>
+        <p>同じ初期配置から，A，Bの順に操作しても，B，Aの順に操作しても，駒のあるマスが一致するような初期配置は何通りあるか．
+ただし，駒を一つも置かない配置も含める．</p>
+    </section>
+    <section aria-labelledby="try-it">
+        <h2 id="try-it">Try it</h2>
+        <noscript><p>Enable JavaScript to play. <span lang="ja">操作するにはJavaScriptを有効にしてください。</span></p></noscript>
+        <div id="packing-counters" class="coin-game packing-counters" lang="en" hidden>
+            <div class="game-settings packing-settings">
+                <label><span data-copy="language">言語</span>
+                    <select id="packing-language" aria-label="Language / 言語">
+                        <option value="en" lang="en">English</option><option value="ja" lang="ja">日本語</option>
+                    </select>
+                </label>
+            </div>
+            <p class="packing-instruction" data-copy="instruction">Click a cell to add or remove a counter.</p>
+            <div id="packing-board" class="packing-board" role="group">
+                <div class="packing-tokens" aria-hidden="true"></div>
+            </div>
+            <div class="game-actions packing-actions">
+                <button type="button" data-direction="left" data-copy="left">A: Pack left</button>
+                <button type="button" data-direction="down" data-copy="down">B: Pack down</button>
+            </div>
+            <div class="game-actions packing-actions packing-secondary">
+                <button id="packing-undo" type="button" data-copy="undo" disabled>Undo</button>
+                <button id="packing-reset" type="button" data-copy="reset" disabled>Reset</button>
+            </div>
+        </div>
+    </section>
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation">
+        <a href="2026-12-11.html" rel="prev">&larr; 2026/12/11</a>
+        <a href="../daily_math_puzzle.html">All Problems</a>
+    </nav>
+</body>
+</html>

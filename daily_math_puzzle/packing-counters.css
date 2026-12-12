@@ -1,0 +1,52 @@
+.packing-counters [hidden] { display: none !important; }
+.packing-counters .packing-settings { justify-content: flex-end; }
+.packing-counters .packing-instruction { margin: 16px 0 20px; }
+.packing-counters .packing-board {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    width: min(100%, 360px);
+    aspect-ratio: 1;
+    margin: 0 auto;
+    border: 1px solid #89969b;
+    box-sizing: border-box;
+    background: #fcfcfc;
+    isolation: isolate;
+}
+.packing-counters .packing-cell {
+    border: 0;
+    border-right: 1px solid #bac4c9;
+    border-bottom: 1px solid #bac4c9;
+    border-radius: 0;
+    padding: 0;
+    min-width: 0;
+    min-height: 0;
+    background: transparent;
+    touch-action: manipulation;
+}
+.packing-counters .packing-cell:nth-child(3n) { border-right: 0; }
+.packing-counters .packing-cell:nth-child(n+7) { border-bottom: 0; }
+.packing-counters .packing-cell:focus-visible { outline-offset: -5px; }
+.packing-counters .packing-tokens { position: absolute; inset: 0; pointer-events: none; }
+.packing-counters .packing-token {
+    position: absolute;
+    width: 19%;
+    height: 19%;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    background: #0072b2;
+    box-shadow: inset 0 0 0 1px #005c91, 0 2px 3px #00345024;
+}
+.packing-counters .packing-actions { justify-content: center; gap: 10px; margin-top: 18px; }
+.packing-counters .packing-actions button { min-width: 112px; touch-action: manipulation; }
+.packing-counters .packing-actions [data-direction] { white-space: nowrap; }
+.packing-counters .packing-actions [data-direction] { background: #087b7f; border-color: #087b7f; color: #fff; }
+.packing-counters .packing-actions [data-direction]:hover { background: #066165; }
+.packing-counters .packing-secondary { margin-top: 10px; }
+.packing-counters [aria-disabled="true"] { cursor: wait; }
+@media (max-width: 390px) {
+    .packing-counters .packing-actions { gap: 8px; }
+    .packing-counters .packing-actions button { min-width: 0; flex: 1 1 40%; padding-inline: 8px; }
+    .packing-counters .packing-actions [data-direction] { font-size: 16px; padding-inline: 4px; }
+}
