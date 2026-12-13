@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/12/13: gathering stones in linked boxes. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/12/13</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="stone-transfer.css" type="text/css">
+    <script type="module" src="stone-transfer.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-12-13" aria-current="page">2026/12/13</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/12/13</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+        <section class="paper problem-statement" lang="en" aria-labelledby="english">
+            <h2 id="english">English</h2>
+            <p>There are finitely many boxes, with lines joining some pairs of boxes, so that any box can be reached from any other by following the lines.
+Each box contains at least one stone, and the total number of stones is a power of two.
+In one move, choose two boxes joined directly by a line and transfer stones from the box with more stones to the one with fewer, doubling the number in the latter.
+If the two boxes contain the same number, you may move all the stones from either one into the other.</p>
+            <p>Prove that, whichever box is chosen as the destination, all the stones can be gathered in that box by repeating these moves.</p>
+        </section>
+
+        <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+            <h2 id="japanese">日本語</h2>
+            <p>いくつかの箱があり，何組かの箱どうしが線で結ばれている．
+どの箱からどの箱へも，線をたどって行ける．
+各箱には石が1個以上入っており，石の総数は2の累乗である．
+1回の操作では，線で直接結ばれた二つの箱を選び，石の多い方から少ない方へ，少ない方の石の数が2倍になるように移す．
+同数なら，どちらか一方へすべて移してよい．</p>
+            <p>どの箱を指定しても，この操作を繰り返して，すべての石をその箱に集められることを示せ．</p>
+        </section>
+
+        <section aria-labelledby="try-it">
+            <h2 id="try-it">Try it</h2>
+            <noscript><p>Enable JavaScript to try this puzzle. ／ 操作するにはJavaScriptを有効にしてください。</p></noscript>
+            <div id="stone-transfer" class="coin-game" lang="en" hidden>
+                <div class="game-settings transfer-settings">
+                    <label for="transfer-size"><span data-copy="boxes">Boxes</span>
+                        <select id="transfer-size">
+                            <option>2</option><option>3</option><option>4</option><option>5</option>
+                            <option selected>6</option><option>7</option><option>8</option><option>9</option><option>10</option>
+                        </select>
+                    </label>
+                    <label for="transfer-total"><span data-copy="total">Stones</span>
+                        <select id="transfer-total"><option>16</option><option selected>32</option><option>64</option><option>128</option></select>
+                    </label>
+                    <label for="transfer-language" class="transfer-language"><span data-copy="language">言語</span>
+                        <select id="transfer-language"><option value="en">English</option><option value="ja">日本語</option></select>
+                    </label>
+                </div>
+                <p class="transfer-instruction" id="transfer-instruction" data-copy="instruction">Tap two linked boxes; if equal, tap the receiving box again.</p>
+                <div class="transfer-summary">
+                    <span><span data-copy="total">Stones</span>: <strong id="transfer-stone-count">32</strong></span>
+                    <span><span data-copy="moves">Moves</span>: <strong id="transfer-move-count">0</strong></span>
+                </div>
+                <div class="transfer-board" role="group" aria-label="Connected boxes" aria-describedby="transfer-instruction"></div>
+                <p class="transfer-message" id="transfer-message" role="status" aria-live="polite" aria-atomic="true"></p>
+                <div class="game-actions transfer-actions">
+                    <button type="button" id="transfer-undo" data-copy="undo" disabled>Undo</button>
+                    <button type="button" id="transfer-reset" data-copy="reset" disabled>Reset</button>
+                    <button type="button" id="transfer-random" class="transfer-random" data-copy="random">Randomize</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation">
+        <a href="2026-12-12.html" rel="prev">&larr; 2026/12/12</a>
+        <a href="../daily_math_puzzle.html">All Problems</a>
+    </nav>
+</body>
+</html>

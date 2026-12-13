@@ -1,0 +1,82 @@
+#stone-transfer {
+    --teal: #087b7f;
+    --muted: #666;
+    padding: 20px;
+    font-family: "Computer Modern", "Hiragino Mincho ProN", "YuMincho", serif;
+}
+#stone-transfer * { box-sizing: border-box; }
+#stone-transfer [hidden] { display: none; }
+#stone-transfer .transfer-settings { gap: 10px 18px; justify-content: flex-start; }
+#stone-transfer .transfer-settings label { gap: 6px; }
+#stone-transfer .transfer-language { margin-left: auto; }
+#stone-transfer select { padding: 6px 9px; }
+#stone-transfer .transfer-instruction { margin: 18px 0 8px; font-size: 16px; }
+#stone-transfer .transfer-summary { display: flex; gap: 12px 24px; flex-wrap: wrap; padding: 10px 0; font-size: 16px; border-bottom: 1px solid #ddd; }
+#stone-transfer .transfer-summary strong { font-weight: normal; font-variant-numeric: tabular-nums; }
+#stone-transfer .transfer-board {
+    position: relative;
+    height: 370px;
+    margin: 10px 0 2px;
+    isolation: isolate;
+    touch-action: manipulation;
+}
+#stone-transfer .transfer-board[data-rows="1"] { height: 190px; }
+#stone-transfer .transfer-board[data-rows="2"] { height: 300px; }
+#stone-transfer .transfer-links { position: absolute; width: 100%; height: 100%; inset: 0; overflow: visible; pointer-events: none; z-index: -1; }
+#stone-transfer .transfer-links line { stroke: #999; stroke-width: 2; vector-effect: non-scaling-stroke; }
+#stone-transfer .transfer-links line.is-available { stroke: var(--teal); stroke-width: 2.5; }
+#stone-transfer .transfer-links line.is-pending { stroke: var(--teal); stroke-width: 3; stroke-dasharray: 6 4; }
+#stone-transfer .transfer-box {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    width: 62px;
+    height: 56px;
+    min-height: 48px;
+    padding: 0;
+    border: 1.5px solid #777;
+    border-radius: 6px;
+    background: #fcfcfc;
+    font: 25px/1 sans-serif;
+    font-variant-numeric: tabular-nums;
+    box-shadow: 0 2px 0 #ddd;
+    -webkit-tap-highlight-color: transparent;
+    transition: background-color .12s, border-color .12s, box-shadow .12s;
+}
+#stone-transfer .transfer-box.is-neighbor { border: 2px dashed var(--teal); }
+#stone-transfer .transfer-box[aria-pressed="true"] { border: 3px solid var(--teal); background: #eaf6f5; box-shadow: 0 0 0 3px #087b7f20; }
+#stone-transfer .transfer-box[aria-pressed="true"]::after { content: "✓"; position: absolute; right: 2px; top: 1px; color: var(--teal); font-size: 12px; }
+#stone-transfer .transfer-box.is-choice { outline: 2px dotted var(--teal); outline-offset: 4px; }
+#stone-transfer .transfer-box.is-empty { background: #f2f2f2; color: #888; border-color: #c3c3c3; box-shadow: none; cursor: default; }
+#stone-transfer .transfer-box.is-complete {
+    color: #075e61;
+    background: #d6f3ed;
+    border: 3px double var(--teal);
+    animation: transfer-glow 1.8s ease-in-out infinite alternate;
+}
+#stone-transfer .transfer-message { min-height: 3.3em; margin: 8px 0 10px; line-height: 1.65; }
+#stone-transfer .transfer-message[data-state="complete"] { color: #08666a; font-weight: bold; }
+#stone-transfer .transfer-message[data-state="blocked"] { color: #8a3d20; }
+#stone-transfer .transfer-actions { gap: 10px; }
+#stone-transfer .transfer-random { margin-left: auto; }
+#stone-transfer .transfer-random:not(:disabled) { color: #fff; background: var(--teal); border-color: var(--teal); }
+#stone-transfer .transfer-random:not(:disabled):hover { background: #066165; }
+#stone-transfer :focus-visible { outline: 3px solid #075e61; outline-offset: 4px; }
+@keyframes transfer-glow {
+    from { box-shadow: 0 0 0 5px #087b7f25, 0 0 16px 5px #25b9a555; }
+    to { box-shadow: 0 0 0 9px #087b7f18, 0 0 26px 10px #25b9a588; }
+}
+@media (max-width: 520px) {
+    #stone-transfer { padding: 12px; }
+    #stone-transfer .transfer-settings { gap: 10px 14px; }
+    #stone-transfer .transfer-language { margin-left: 0; }
+    #stone-transfer .transfer-box { width: 48px; height: 48px; font-size: 22px; }
+    #stone-transfer .transfer-board { height: 310px; }
+    #stone-transfer .transfer-board[data-rows="2"] { height: 260px; }
+    #stone-transfer .transfer-board[data-rows="1"] { height: 160px; }
+    #stone-transfer .transfer-actions button { padding: 6px 10px; }
+    #stone-transfer .transfer-random { margin-left: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+    #stone-transfer .transfer-box { transition: none; }
+    #stone-transfer .transfer-box.is-complete { animation: none; box-shadow: 0 0 0 5px #087b7f25, 0 0 20px 7px #25b9a577; }
+}
