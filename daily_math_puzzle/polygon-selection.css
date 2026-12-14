@@ -1,0 +1,46 @@
+.polygon-selection { --teal: #0b8989; --line: #3d5256; padding: 18px; }
+.polygon-selection[hidden] { display: none; }
+.polygon-selection .polygon-settings { gap: 12px 20px; }
+.polygon-selection .polygon-generate { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.polygon-selection .polygon-hint { font-size: 14px; margin: 16px 0 12px; }
+.polygon-selection .polygon-panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 16px; }
+.polygon-selection .polygon-panel { min-width: 0; display: grid; grid-template-rows: subgrid; grid-row: span 4; }
+.polygon-selection .polygon-panel + .polygon-panel { position: relative; }
+.polygon-selection .polygon-panel + .polygon-panel::before { content: ''; position: absolute; left: -8px; top: 0; bottom: 0; width: 1px; background: #ddd; }
+.polygon-selection .polygon-panel h3 { margin: 8px 0; font-size: 16px; }
+.polygon-selection .polygon-stats { font-size: 14px; min-height: 3.3em; margin: 0; }
+.polygon-selection .polygon-stats strong { color: #076e70; font-size: 20px; font-weight: normal; }
+.polygon-selection .polygon-board { width: 100%; display: block; overflow: visible; touch-action: manipulation; user-select: none; }
+.polygon-selection .polygon-face { fill: #f4f7f7; stroke: var(--line); stroke-width: 1.5; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.polygon-selection .polygon-face.is-covered, .polygon-selection .polygon-face.is-selected { fill: var(--teal); }
+.polygon-selection .polygon-face.is-blocked { fill: #eceff0; }
+.polygon-selection [data-mode="faces"] .polygon-face { cursor: pointer; }
+.polygon-selection [data-mode="faces"] .polygon-face.is-blocked { cursor: not-allowed; }
+.polygon-selection .polygon-face:focus { outline: none; }
+.polygon-selection .polygon-face:focus-visible { stroke: #c77912; stroke-width: 3; }
+.polygon-selection .polygon-node { fill: #fcfcfc; stroke: var(--line); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.polygon-selection .polygon-node.is-selected { fill: #123f44; stroke: #fff; stroke-width: 2; }
+.polygon-selection .polygon-hit { fill: transparent; stroke: transparent; cursor: pointer; }
+.polygon-selection .polygon-vertex:focus { outline: none; }
+.polygon-selection .polygon-vertex:focus-visible .polygon-hit { stroke: #c77912; stroke-width: 2; vector-effect: non-scaling-stroke; }
+.polygon-selection .polygon-mark { fill: #fff; font: bold 20px sans-serif; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+.polygon-selection .polygon-vertex-mark { fill: none; stroke: #fff; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+.polygon-selection .polygon-expand { font-size: 14px; padding: 5px 10px; margin-top: 4px; justify-self: start; }
+.polygon-selection .polygon-status { min-height: 1.65em; margin: 16px 0 10px; font-size: 15px; }
+.polygon-selection .polygon-status[data-state="blocked"] { color: #963f28; }
+.polygon-selection .polygon-status[data-state="complete"] { color: #076e70; }
+.polygon-selection .polygon-dialog { width: min(540px, calc(100vw - 24px)); max-width: none; max-height: calc(100dvh - 24px); box-sizing: border-box; padding: 16px; border: 1px solid #a2acac; background: #fcfcfc; color: #333; }
+.polygon-selection .polygon-dialog::backdrop { background: #17353985; }
+.polygon-selection .polygon-dialog-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.polygon-selection .polygon-dialog h3 { margin: 0; }
+.polygon-selection .polygon-dialog .polygon-board { max-height: calc(100dvh - 220px); }
+.polygon-selection .polygon-dialog-status { font-size: 14px; min-height: 3.3em; margin: 8px 0; }
+@media (max-width: 520px) {
+    .polygon-selection { padding: 12px 8px; }
+    .polygon-selection .polygon-panels { column-gap: 8px; }
+    .polygon-selection .polygon-panel + .polygon-panel::before { left: -4px; }
+    .polygon-selection .polygon-panel h3 { font-size: 14px; }
+    .polygon-selection .polygon-stats { font-size: 14px; }
+    .polygon-selection .polygon-settings { align-items: flex-start; }
+    .polygon-selection .polygon-board { margin: 8px 0; }
+}

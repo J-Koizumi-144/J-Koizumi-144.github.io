@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/12/14: vertices and disjoint faces in a polygon partition. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/12/14</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="polygon-selection.css" type="text/css">
+    <script type="module" src="polygon-selection.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-12-14" aria-current="page">2026/12/14</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/12/14</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+    <section class="paper problem-statement" lang="en" aria-labelledby="english">
+        <h2 id="english">English</h2>
+        <p>Let \(n\geq3\) be an integer.
+A convex \(n\)-gon \(P\) is partitioned into \(n\) polygons \(Q_1,\ldots,Q_n\).
+Each \(Q_i\) has exactly one side of \(P\) as one of its own sides.
+No vertex of the partition lies in the relative interior of a side of another polygon.</p>
+        <p>Prove that the following two numbers are equal:</p>
+        <ul><li>The minimum number of vertices of the partition that can be chosen so that every \(Q_i\) contains at least one chosen vertex.</li><li>The maximum number of polygons that can be chosen from \(Q_1,\ldots,Q_n\) so that no two of them have a point in common.</li></ul>
+    </section>
+    <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+        <h2 id="japanese">日本語</h2>
+        <p>\(n\geq3\) を整数とする．
+凸 \(n\) 角形 \(P\) が，\(n\) 個の多角形 \(Q_1,\ldots,Q_n\) に分割されている．
+各 \(Q_i\) は \(P\) の辺をちょうど1本，自身の辺としてもつ．
+また，分割に現れるどの頂点も，他の多角形の辺の途中にはないものとする．</p>
+        <p>次の二つの数が等しいことを示せ．</p>
+        <ul><li>すべての \(Q_i\) が選んだ頂点を少なくとも一つ含むように，分割の頂点を選ぶときの最小個数．</li><li>どの二つも共通点をもたないように，\(Q_1,\ldots,Q_n\) から多角形を選ぶときの最大個数．</li></ul>
+    </section>
+    <section aria-labelledby="try-it">
+        <h2 id="try-it">Try it</h2>
+        <noscript><p>Enable JavaScript to try the puzzle. <span lang="ja">操作するにはJavaScriptを有効にしてください．</span></p></noscript>
+        <div id="polygon-selection" class="coin-game polygon-selection" lang="en" hidden>
+            <div class="game-settings polygon-settings">
+                <div class="polygon-generate">
+                    <label><span data-copy="sides">Faces</span> <select id="polygon-size"></select></label>
+                    <button type="button" id="polygon-random" data-copy="random">New pattern</button>
+                </div>
+                <label><span id="polygon-language-label" data-copy="language" lang="ja">言語</span>
+                    <select id="polygon-language"><option value="en" lang="en">English</option><option value="ja" lang="ja">日本語</option></select>
+                </label>
+            </div>
+            <p class="polygon-hint" data-copy="instruction">Tap a vertex or face to select or deselect it.</p>
+            <div class="polygon-panels">
+                <div class="polygon-panel">
+                    <h3 id="vertices-title" data-copy="vertices">Select vertices</h3>
+                    <p class="polygon-stats" id="vertices-stats"></p>
+                    <svg id="vertices-board" class="polygon-board" viewBox="0 0 420 420" data-mode="vertices" role="group" aria-labelledby="vertices-title"></svg>
+                    <button type="button" class="polygon-expand" data-expand="vertices" data-copy="expand">Expand</button>
+                </div>
+                <div class="polygon-panel">
+                    <h3 id="faces-title" data-copy="faces">Select faces</h3>
+                    <p class="polygon-stats" id="faces-stats"></p>
+                    <svg id="faces-board" class="polygon-board" viewBox="0 0 420 420" data-mode="faces" role="group" aria-labelledby="faces-title"></svg>
+                    <button type="button" class="polygon-expand" data-expand="faces" data-copy="expand">Expand</button>
+                </div>
+            </div>
+            <p id="polygon-status" class="polygon-status" role="status" aria-live="polite" aria-atomic="true"></p>
+            <div class="game-actions">
+                <button type="button" id="polygon-undo" data-copy="undo" disabled>Undo</button>
+                <button type="button" id="polygon-reset" data-copy="reset" disabled>Reset</button>
+            </div>
+            <dialog id="polygon-dialog" class="polygon-dialog" aria-labelledby="polygon-dialog-title">
+                <div class="polygon-dialog-head"><h3 id="polygon-dialog-title"></h3><button type="button" id="polygon-close" data-copy="close">Close</button></div>
+                <svg id="expanded-board" class="polygon-board" viewBox="0 0 420 420" role="group" aria-labelledby="polygon-dialog-title"></svg>
+                <p id="polygon-dialog-status" class="polygon-dialog-status" role="status" aria-live="polite"></p>
+            </dialog>
+        </div>
+    </section>
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation">
+        <a href="2026-12-13.html" rel="prev">&larr; 2026/12/13</a>
+        <a href="../daily_math_puzzle.html">All Problems</a>
+    </nav>
+</body>
+</html>
