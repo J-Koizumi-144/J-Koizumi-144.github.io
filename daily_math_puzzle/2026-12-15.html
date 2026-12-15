@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/12/15: coins in a row and a balance scale. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/12/15</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="counterfeit-coin.css" type="text/css">
+    <script type="module" src="counterfeit-coin.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-12-15" aria-current="page">2026/12/15</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/12/15</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+        <section class="paper problem-statement" lang="en" aria-labelledby="english">
+            <h2 id="english">English</h2>
+            <p>Of \(n\) coins arranged in a row, exactly one is counterfeit.
+All genuine coins weigh the same, and the counterfeit is heavier.</p>
+            <p>You use a balance scale \(k\) times, where \(k\geq3\).
+The two pans must hold the same number of coins, but this number may vary from one weighing to the next.
+The coins on each pan must form a single consecutive block in the row.
+Return the coins to their original positions after each weighing.
+You must decide which coins to put on which pan for all \(k\) weighings before the first weighing.</p>
+            <p>Find the largest possible \(n\), in terms of \(k\), for which you can always identify the counterfeit from the outcomes alone (left heavier, right heavier, or balance).</p>
+        </section>
+
+        <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+            <h2 id="japanese">日本語</h2>
+            <p>横一列に並んだ \(n\) 枚の硬貨のうち，1枚だけが偽物である．
+本物はどれも同じ重さで，偽物は本物より重い．</p>
+            <p>天秤を \(k\) 回使う（\(k\geq3\)）．
+左右の皿には同じ枚数の硬貨を載せるが，その枚数は回ごとに変えてよい．
+各皿に載せる硬貨は，列の中でひと続きになっていなければならない．
+量るたびに硬貨は元の位置に戻す．
+どの硬貨をどちらの皿に載せるかは，\(k\) 回分すべてを最初に決めておく．</p>
+            <p>各回の結果（左が重い，右が重い，つり合う）だけから偽物を必ず特定できる \(n\) の最大値を，\(k\) を用いて表せ．</p>
+        </section>
+
+    <section aria-labelledby="try-it">
+        <h2 id="try-it">Try it</h2>
+        <noscript><p>Enable JavaScript to play. <span lang="ja">遊ぶにはJavaScriptを有効にしてください．</span></p></noscript>
+        <div id="counterfeit-coin" class="coin-game" lang="en" hidden>
+            <div class="game-settings">
+                <label><span data-text="coins">Coins</span><select id="cc-size"></select></label>
+                <button type="button" id="cc-new">
+                    <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v5h5M3.5 7.5a7 7 0 1 1 .2 5.6"/></svg>
+                    <span data-text="newGame">New game</span>
+                </button>
+                <label class="cc-lang"><span id="cc-language-label" data-text="language" lang="ja">言語</span>
+                    <select id="cc-language"><option value="en" lang="en">English</option><option value="ja" lang="ja">日本語</option></select>
+                </label>
+            </div>
+            <div class="cc-modes" role="group" id="cc-modes">
+                <button id="cc-free" type="button" data-text="free" aria-pressed="true">One at a time</button>
+                <button id="cc-plan" type="button" data-text="plan" aria-pressed="false">Plan first (puzzle)</button>
+            </div>
+            <div class="cc-stage">
+                <svg id="cc-scale" viewBox="0 0 480 181" aria-hidden="true" focusable="false">
+                    <defs>
+                        <linearGradient id="cc-bronze" x2="1" y2="0">
+                            <stop stop-color="#876336"/><stop offset=".26" stop-color="#f2d399"/><stop offset=".55" stop-color="#e2b967"/><stop offset="1" stop-color="#956732"/>
+                        </linearGradient>
+                        <linearGradient id="cc-brass" x2="0" y2="1">
+                            <stop stop-color="#fff0be"/><stop offset=".36" stop-color="#e7c881"/><stop offset="1" stop-color="#a47a39"/>
+                        </linearGradient>
+                        <linearGradient id="cc-iron" x2="1" y2="0">
+                            <stop stop-color="#25454a"/><stop offset=".32" stop-color="#587175"/><stop offset=".73" stop-color="#29474e"/><stop offset="1" stop-color="#183840"/>
+                        </linearGradient>
+                        <linearGradient id="cc-glass" x2="0" y2="1">
+                            <stop stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+                        </linearGradient>
+                        <g id="cc-suspension" fill="none" stroke-linejoin="round">
+                            <path d="M-62 69 0 5 62 69 M0 5V69" stroke="#334f52" stroke-width="2.1"/>
+                            <circle r="5.5" fill="url(#cc-brass)" stroke="#2c4649" stroke-width="2"/>
+                            <circle r="2" fill="#62491e"/>
+                        </g>
+                        <g id="cc-boat" stroke-linejoin="round">
+                            <path d="M-65 67C-44 98 44 98 65 67Z" fill="currentColor" stroke="#203e44" stroke-width="2"/>
+                            <path d="M-59 69Q-46 82 -13 85Q-33 80 -38 69" fill="url(#cc-glass)"/>
+                            <rect x="-68" width="136" y="64" height="6" rx="3" fill="currentColor" stroke="#203e44" stroke-width="2"/>
+                            <path d="M-64 66H64" stroke="#fff" stroke-opacity=".6" stroke-width="1.4"/>
+                        </g>
+                        <g id="cc-disc">
+                            <rect x="-17" y="-6" width="34" height="7" rx="3" fill="#edb338" stroke="#8b5713" stroke-width="1.4"/>
+                            <path d="M-14 -3H-4M9 -4v3M12 -4v3" stroke="#fff2b4" stroke-width="1.7"/>
+                            <path d="M-10 -1h18" stroke="#cd8620" stroke-width="1.5"/>
+                        </g>
+                    </defs>
+                    <ellipse cx="240" cy="169" rx="103" ry="7" fill="#203e44" opacity=".08"/>
+                    <g stroke="#203e44" stroke-width="2.2" stroke-linejoin="round">
+                        <path d="M231 148 234 48H246L249 148" fill="url(#cc-iron)"/>
+                        <path d="M238 71 236 136" stroke="#96b0af" stroke-width="1.8"/>
+                        <rect x="228" y="63" width="24" height="7" rx="3" fill="url(#cc-brass)"/>
+                        <path d="M226 148V139H254V148L272 158H208Z" fill="url(#cc-iron)"/>
+                        <rect x="223" y="137" width="34" height="7" rx="3" fill="url(#cc-brass)"/>
+                        <path d="M187 162Q188 154 202 154H278Q292 154 293 162Z" fill="url(#cc-brass)"/>
+                        <rect x="175" y="161" width="130" height="8" rx="4" fill="#29474c"/>
+                        <path d="M240 53 212 16Q240 -1 268 16Z" fill="#fff9e8"/>
+                        <path d="M240 8V17M228 11l2 6M252 11l-2 6M219 15l3 4M261 15l-3 4" stroke-width="1.7"/>
+                    </g>
+                    <g class="cc-beam" stroke="#203e44" stroke-width="2" stroke-linejoin="round">
+                        <path d="M237 52 240 14 243 52Z" fill="#a04a2e" stroke="#90452d" stroke-width="1.6"/>
+                        <path d="M81 48Q102 40 132 45L214 45Q240 29 266 45H348Q378 40 399 48V55H266Q240 68 214 55H81Z" fill="url(#cc-iron)"/>
+                        <path d="M91 50H389" stroke="#e5c586" stroke-width="2.4"/>
+                    </g>
+                    <circle cx="240" cy="51" r="14" fill="url(#cc-brass)" stroke="#203e44" stroke-width="2.6"/>
+                    <circle cx="240" cy="51" r="7.5" fill="#344f52" stroke="#97713b" stroke-width="1.5"/>
+                    <circle cx="240" cy="51" r="3.4" fill="#f6d789"/>
+                    <g transform="translate(81 51)">
+                        <g class="cc-pan cc-pan-left" color="#0b9191"><use href="#cc-suspension"/><g id="cc-stack-left"></g><use href="#cc-boat"/></g>
+                    </g>
+                    <g transform="translate(399 51)">
+                        <g class="cc-pan cc-pan-right" color="#de6847"><use href="#cc-suspension"/><g id="cc-stack-right"></g><use href="#cc-boat"/></g>
+                    </g>
+                </svg>
+                <div class="cc-readout">
+                    <span class="cc-left"><span data-text="left">Left</span> <b id="cc-left"></b></span>
+                    <strong id="cc-result"></strong>
+                    <span class="cc-right"><span data-text="right">Right</span> <b id="cc-right"></b></span>
+                </div>
+            </div>
+            <div id="cc-coins" role="group" aria-describedby="cc-status"></div>
+            <div class="cc-prompt">
+                <label id="cc-width-label"><span data-text="perPan">Per pan</span><select id="cc-width"></select></label>
+                <div id="cc-status" role="status" aria-atomic="true"></div>
+            </div>
+            <div class="game-actions">
+                <button type="button" id="cc-undo" data-text="undo" disabled>Undo</button>
+                <button type="button" id="cc-commit" class="cc-primary" disabled>Weigh</button>
+                <button type="button" id="cc-run" data-text="run" hidden>Weigh all</button>
+                <button type="button" id="cc-guess" data-text="guess">Make a guess</button>
+                <button type="button" id="cc-back" data-text="back" hidden>Back</button>
+                <button type="button" id="cc-confirm" class="cc-primary" hidden disabled>Confirm</button>
+                <button type="button" id="cc-replay" data-text="replay" hidden>Edit plan</button>
+                <button type="button" id="cc-again" class="cc-primary" data-text="again" hidden>Play again</button>
+            </div>
+            <div class="cc-stats">
+                <span><span id="cc-count-label">Weighings</span> <b id="cc-count">0</b></span>
+                <span><span data-text="best">Personal best</span> <b id="cc-best"></b></span>
+            </div>
+            <div id="cc-log" hidden>
+                <div class="cc-line cc-heading" aria-hidden="true">
+                    <span>#</span><span class="cc-left" data-text="left">Left</span><span class="cc-strip"></span><span class="cc-right" data-text="right">Right</span><span id="cc-last-heading"></span>
+                </div>
+                <div id="cc-records" role="group"></div>
+            </div>
+        </div>
+    </section>
+</main>
+    <nav class="puzzle-footer" aria-label="Problem navigation">
+        <a href="2026-12-14.html" rel="prev">&larr; 2026/12/14</a>
+        <a href="../daily_math_puzzle.html">All Problems</a>
+    </nav>
+</body>
+</html>

@@ -1,0 +1,274 @@
+#counterfeit-coin {
+    --teal: #086f70;
+    --rust: #ae4121;
+    --ink: #203f43;
+    --muted: #53666a;
+    --rule: #d2dedd;
+    --pale: #e7f4f1;
+    color: var(--ink);
+    border-color: #bfcecc;
+    border-radius: 9px;
+    padding: 18px 20px 14px;
+    line-height: 1.5;
+    font-variant-numeric: tabular-nums;
+    background: #fff;
+    font-family: "Computer Modern", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+}
+#counterfeit-coin[lang="ja"] { font-size: 15px; }
+#counterfeit-coin *, #counterfeit-coin *::after { box-sizing: border-box; }
+#counterfeit-coin [hidden] { display: none; }
+#counterfeit-coin button, #counterfeit-coin select {
+    border-radius: 6px;
+    padding: 6px 12px;
+    border-color: #a7bdbb;
+    background: white;
+    line-height: 1.25;
+    touch-action: manipulation;
+}
+#counterfeit-coin button { -webkit-tap-highlight-color: transparent; }
+#counterfeit-coin button:disabled { color: #6e7d80; background: #f3f6f6; border-color: #dae3e2; }
+#counterfeit-coin button:not(:disabled):hover { background: #eaf5f4; }
+#counterfeit-coin select { min-height: 40px; padding: 5px 8px; font-size: 16px; }
+#counterfeit-coin :focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+#counterfeit-coin .game-settings { gap: 10px 15px; justify-content: flex-start; }
+#counterfeit-coin .game-settings label { gap: 7px; }
+#counterfeit-coin .cc-lang { margin-left: auto; }
+#counterfeit-coin #cc-new {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--teal);
+    padding: 5px 6px;
+    border-color: transparent;
+    min-height: 40px;
+}
+#counterfeit-coin .cc-modes {
+    margin-top: 13px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    background: #edf3f2;
+    border-radius: 7px;
+    padding: 3px;
+    gap: 3px;
+}
+#counterfeit-coin .cc-modes button {
+    min-height: 40px;
+    background: transparent;
+    color: #425859;
+    border: none;
+    padding: 5px;
+}
+#counterfeit-coin .cc-modes button[aria-pressed="true"],
+#counterfeit-coin button.cc-primary:not(:disabled) {
+    background: var(--teal);
+    color: #fff;
+    border-color: var(--teal);
+}
+#counterfeit-coin button.cc-primary:not(:disabled):hover { background: #025a5b; }
+#counterfeit-coin .cc-stage { max-width: 470px; margin: 18px auto 16px; }
+#counterfeit-coin #cc-scale { width: 100%; display: block; }
+#counterfeit-coin .cc-beam { transform-origin: 240px 51px; }
+#counterfeit-coin .cc-beam, #counterfeit-coin .cc-pan {
+    transition: transform .56s cubic-bezier(.33, 1.6, .55, 1);
+}
+#counterfeit-coin [data-result="left"] .cc-beam { transform: rotate(-8deg); }
+#counterfeit-coin [data-result="right"] .cc-beam { transform: rotate(8deg); }
+#counterfeit-coin [data-result="left"] .cc-pan-left { transform: translate(1.55px, 22.13px); }
+#counterfeit-coin [data-result="right"] .cc-pan-right { transform: translate(-1.55px, 22.13px); }
+#counterfeit-coin [data-result="right"] .cc-pan-left { transform: translate(1.55px, -22.13px); }
+#counterfeit-coin [data-result="left"] .cc-pan-right { transform: translate(-1.55px, -22.13px); }
+#counterfeit-coin .cc-readout {
+    display: grid;
+    grid-template-columns: 1fr 1.14fr 1fr;
+    text-align: center;
+    align-items: center;
+    margin-top: 5px;
+    min-height: 30px;
+}
+#counterfeit-coin .cc-left { color: var(--teal); }
+#counterfeit-coin .cc-right { color: var(--rust); }
+#counterfeit-coin .cc-readout b, #counterfeit-coin .cc-stats b {
+    font: 600 17px/1.25 system-ui, sans-serif;
+    margin-left: 4px;
+}
+#counterfeit-coin #cc-result { font-weight: 500; font-size: .94em; color: var(--muted); }
+#counterfeit-coin #cc-result.cc-measured { font-weight: bold; color: var(--ink); }
+#counterfeit-coin #cc-coins {
+    display: grid;
+    grid-template-columns: repeat(var(--columns), minmax(0, 54px));
+    justify-content: center;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+    touch-action: none;
+    margin: 0 auto;
+    padding: 2px 0;
+    row-gap: 7px;
+}
+#counterfeit-coin button.cc-coin, #counterfeit-coin button.cc-coin:not(:disabled):hover {
+    --mark: transparent;
+    display: grid;
+    place-items: center;
+    position: relative;
+    padding: 5px 3px 7px;
+    min-width: 0;
+    background: transparent;
+    color: #6c400c;
+    border: none;
+    min-height: 44px;
+    border-radius: 7px;
+    touch-action: none;
+}
+#counterfeit-coin .cc-coin span {
+    width: 100%;
+    aspect-ratio: 1;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    border: 1.5px solid #b8791c;
+    outline: 1.2px solid #d89d36;
+    outline-offset: -5px;
+    background: linear-gradient(128deg, #ffe5a1 8%, #ffefb4 31%, #ffda74 53%, #f9bd49 90%);
+    box-shadow: 0 2px 0 #b2751b, inset 0 0 0 1.5px #fff1ba, 0 3px 3px #44250021;
+    font: 650 18px/1 system-ui, sans-serif;
+    letter-spacing: -.03em;
+    transition: transform .15s, box-shadow .15s;
+    pointer-events: none;
+}
+#counterfeit-coin .cc-coin[data-mark="left"]  { --mark: var(--teal); }
+#counterfeit-coin .cc-coin[data-mark="right"] { --mark: var(--rust); }
+#counterfeit-coin .cc-coin[data-mark="pick"]  { --mark: #385692; }
+#counterfeit-coin .cc-coin[data-mark="miss"]  { --mark: #a73d20; }
+#counterfeit-coin .cc-coin[data-mark="reveal"] { --mark: #05765d; }
+#counterfeit-coin .cc-coin:not([data-mark=""]) span {
+    box-shadow: 0 0 0 2.5px var(--mark), 0 3px 0 var(--mark), inset 0 0 0 1.5px #fff1ba;
+    transform: translateY(-2px);
+}
+#counterfeit-coin .cc-coin:not([data-mark=""])::after {
+    content: attr(data-tag);
+    background: var(--mark);
+    color: white;
+    font: 650 11px/17px system-ui, sans-serif;
+    position: absolute;
+    right: 0;
+    bottom: 1px;
+    min-width: 17px;
+    height: 17px;
+    border-radius: 50%;
+}
+#counterfeit-coin .cc-coin[data-mark="reveal"] span {
+    background: radial-gradient(circle at 36% 28%, #e0ffed, #95e0c9);
+    outline-color: #50a693;
+    color: #004339;
+    border-color: white;
+    box-shadow: 0 0 0 3px var(--mark), 0 0 12px #63c7a8;
+}
+@media (hover: hover) {
+    #counterfeit-coin button.cc-coin:not(:disabled):hover span { transform: translateY(-4px); }
+}
+#counterfeit-coin .cc-prompt {
+    margin: 12px 0 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px 18px;
+    min-height: 44px;
+}
+#counterfeit-coin #cc-width-label:not([hidden]) { display: flex; gap: 8px; align-items: center; white-space: nowrap; }
+#counterfeit-coin #cc-status { color: var(--muted); font-size: .95em; }
+#counterfeit-coin #cc-status[data-kind="error"] { color: #9e3616; }
+#counterfeit-coin #cc-status[data-kind="done"] { text-align: center; }
+#counterfeit-coin #cc-status strong { display: block; font-size: 1.13em; color: var(--teal); }
+#counterfeit-coin #cc-status strong.cc-missed { color: var(--rust); }
+#counterfeit-coin .game-actions { justify-content: center; gap: 10px; flex-wrap: nowrap; }
+#counterfeit-coin .game-actions button { min-width: 18%; padding: 9px 16px; }
+#counterfeit-coin .game-actions button.cc-primary { min-width: 24%; }
+#counterfeit-coin #cc-guess, #counterfeit-coin #cc-run:enabled { border-color: var(--teal); color: var(--teal); }
+#counterfeit-coin .cc-stats {
+    margin-top: 18px;
+    border-top: 1px solid var(--rule);
+    padding-top: 12px;
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+    flex-wrap: wrap;
+    color: var(--muted);
+}
+#counterfeit-coin .cc-stats b { color: var(--ink); }
+#counterfeit-coin #cc-best { color: var(--teal); }
+#counterfeit-coin #cc-log { margin-top: 12px; }
+#counterfeit-coin .cc-line {
+    display: grid;
+    grid-template-columns: minmax(30px, .55fr) 1fr 2.6fr 1fr 1.6fr;
+    align-items: center;
+    gap: 5px;
+    text-align: center;
+    font-size: .95em;
+}
+#counterfeit-coin .cc-heading { font-size: .88em; color: var(--muted); padding-bottom: 5px; }
+#counterfeit-coin button.cc-line {
+    border: 0;
+    border-radius: 0;
+    border-top: 1px solid #dce6e5;
+    padding: 5px 0;
+    width: 100%;
+}
+#counterfeit-coin .cc-line[aria-pressed="true"] { background: var(--pale); }
+#counterfeit-coin .cc-line > :first-child { color: var(--muted); }
+#counterfeit-coin .cc-strip { display: flex; gap: 2px; justify-content: center; }
+#counterfeit-coin .cc-strip i { flex: 1; max-width: 13px; background: #dee6e4; height: 9px; border-radius: 2px; }
+#counterfeit-coin .cc-strip .cc-left { background: #0b8989; }
+#counterfeit-coin .cc-strip .cc-right { background: #d36039; }
+@media (max-width: 640px) {
+    #counterfeit-coin { padding: 12px; }
+    #counterfeit-coin .cc-stage { margin: 14px auto 11px; }
+    #counterfeit-coin .cc-prompt { gap: 9px; }
+    #counterfeit-coin .game-actions { gap: 6px; }
+    #counterfeit-coin .game-actions button { padding: 8px 10px; }
+    #counterfeit-coin .cc-line { grid-template-columns: .5fr 1fr 1fr 1.6fr; }
+    #counterfeit-coin .cc-strip { display: none; }
+}
+@media (max-width: 520px) {
+    #counterfeit-coin, #counterfeit-coin[lang="ja"] { font-size: 15px; }
+    #counterfeit-coin .game-settings { gap: 6px 10px; }
+    #counterfeit-coin .game-settings label { gap: 4px; }
+    #counterfeit-coin .cc-modes { margin-top: 9px; }
+    #counterfeit-coin .cc-modes button { padding: 4px; }
+    #counterfeit-coin #cc-new { justify-content: center; width: 40px; border-color: #a7bdbb; }
+    #counterfeit-coin #cc-new span { display: none; }
+    #counterfeit-coin #cc-new svg { height: 20px; width: 20px; }
+    #counterfeit-coin #cc-status { text-wrap: pretty; }
+    #counterfeit-coin .cc-lang { margin-left: auto; }
+    #counterfeit-coin select { padding: 4px; }
+    #counterfeit-coin .cc-readout b { margin-left: 1px; font-size: 15px; }
+    #counterfeit-coin #cc-coins { row-gap: 1px; }
+    #counterfeit-coin .cc-coin span { font-size: 16px; }
+    #counterfeit-coin .cc-prompt { margin: 10px 0; gap: 10px; min-height: 60px; }
+    #counterfeit-coin #cc-width-label { gap: 3px; flex-direction: column; font-size: 13px; }
+    #counterfeit-coin #cc-width { min-width: 58px; }
+    #counterfeit-coin .game-actions button { flex: 1 1 auto; padding: 6px; }
+    #counterfeit-coin .cc-stats { margin-top: 14px; }
+    #counterfeit-coin .cc-line { font-size: .93em; gap: 2px; }
+    #counterfeit-coin .cc-heading { font-size: .88em; }
+}
+@media (max-width: 405px) {
+    #counterfeit-coin { padding: 10px 8px; }
+    #counterfeit-coin[lang="ja"] { font-size: 14px; }
+    #counterfeit-coin .game-settings { gap: 4px; }
+    #counterfeit-coin .cc-lang { font-size: 13px; }
+    #counterfeit-coin .game-settings select { padding-inline: 2px; }
+    #counterfeit-coin .cc-readout { font-size: 13px; grid-template-columns: 1fr 1fr 1fr; }
+    #counterfeit-coin .cc-readout b { white-space: nowrap; }
+    #counterfeit-coin .cc-stats b, #counterfeit-coin .cc-readout b { font-size: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    #counterfeit-coin .cc-coin span, #counterfeit-coin .cc-pan, #counterfeit-coin .cc-beam { transition: none; }
+}
+#counterfeit-coin button.cc-line:disabled { background: #fff; color: var(--ink); }
+#counterfeit-coin .cc-spoken {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
