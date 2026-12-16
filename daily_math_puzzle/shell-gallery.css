@@ -1,0 +1,22 @@
+#shell-gallery{padding:18px;--red:#c24943;--blue:#0072b2}
+#shell-gallery .sg-board{position:relative;width:100%;margin:18px 0;background:#faf8f3;border:1px solid #d7d0c4;border-radius:8px;box-sizing:border-box;touch-action:pan-y}
+#shell-gallery .sg-board>svg{position:absolute;inset:0;width:100%;height:100%}
+#shell-gallery .sg-line{stroke:#9a9386;stroke-width:7;stroke-linecap:round}
+#shell-gallery .sg-line.used{stroke:#c7c4bd;stroke-dasharray:5 5}
+#shell-gallery .sg-room,#shell-gallery .sg-edge{position:absolute;transform:translate(-50%,-50%);box-sizing:border-box;padding:0;display:grid;place-items:center}
+#shell-gallery .sg-room{width:54px;height:64px;min-height:0;background:#fff;border:2px solid #a9a397;border-radius:10px;font-size:12px;line-height:1}
+#shell-gallery .sg-room svg{width:34px;height:30px;display:block}
+#shell-gallery .sg-room .sg-initial{display:flex;align-items:center;gap:3px;font-size:10px;color:#555}
+#shell-gallery .sg-dot{width:8px;height:8px;display:inline-block;border-radius:50%;background:var(--shell)}
+#shell-gallery .sg-edge{width:38px;height:38px;min-height:38px;border-radius:50%;background:#fff;font-size:19px;z-index:2}
+#shell-gallery .sg-edge:disabled{background:#e8e6e0;color:#777}
+#shell-gallery .sg-edge[aria-pressed=true]{outline:3px solid #d8a52f}
+#shell-gallery .sg-room.side-a{background:#fff3ce;border-color:#c7972e}
+#shell-gallery .sg-room.side-b{background:#e6f4ee;border-color:#398269}
+#shell-gallery .sg-stats{display:flex;flex-wrap:wrap;gap:8px 24px;margin:12px 0}
+#shell-gallery .sg-instruction{margin:14px 0;font-size:14px}
+#shell-gallery .sg-board.complete{box-shadow:0 0 0 3px #d6b431,0 0 18px #ebd86b}
+#shell-gallery .sg-initial-legend{font-size:13px;color:#555}
+#shell-gallery #sg-cut{min-height:1.7em;font-size:14px;margin:8px 0}
+#shell-gallery #sg-status{min-height:1.7em;margin:12px 0}
+@media(max-width:520px){#shell-gallery{padding:10px}#shell-gallery .sg-room{width:44px;height:59px}#shell-gallery .sg-room svg{width:29px;height:26px}#shell-gallery .sg-edge{width:34px;height:34px;min-height:34px}#shell-gallery .game-settings{gap:10px}#shell-gallery .game-settings button,#shell-gallery .game-settings select,#shell-gallery .game-actions button{font-size:14px;padding:5px 8px}}

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/12/16: rearranging shells in a museum. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/12/16</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="shell-gallery.css" type="text/css">
+    <script type="module" src="shell-gallery.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-12-16" aria-current="page">2026/12/16</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/12/16</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+        <section class="paper problem-statement" lang="en" aria-labelledby="english">
+            <h2 id="english">English</h2>
+<p>A museum has \(2n\) rooms.
+Some pairs of rooms are connected by corridors, one corridor per pair.
+Between any two rooms there is exactly one route that visits no room twice.</p>
+<p>There are \(n\) red shells and \(n\) blue shells, one on display in each room.
+Every corridor divides the museum into two parts.
+Initially, on each side of every corridor, the numbers of red and blue shells differ by at most one.</p>
+<p>In one move, you choose a corridor and swap the shells in the rooms at its two ends.
+At least one of the two shells must be red.</p>
+<p>Prove that you can use each corridor exactly once in such an order that every room ends up with a shell of the opposite color.</p>
+</section>
+
+        <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+            <h2 id="japanese">日本語</h2>
+<p>博物館には \(2n\) 個の部屋があり，何組かの部屋がそれぞれ1本の通路で結ばれている．
+どの2部屋の間にも，同じ部屋を二度通らずに行く道順がちょうど一つある．</p>
+<p>赤と青の貝殻が \(n\) 個ずつあり，各部屋に1個ずつ飾られている．
+初めの配置では，どの通路を境に館内を二つに分けても，それぞれの側で赤い貝殻と青い貝殻の個数の差は1以下である．</p>
+<p>1回の操作では，通路を1本選び，その両端の部屋の貝殻を交換する．
+ただし，交換する2個のうち少なくとも1個は赤でなければならない．</p>
+<p>すべての通路をちょうど1回ずつ使って，どの部屋の貝殻も初めと違う色にできることを示せ．</p>
+</section>
+
+<section aria-labelledby="try-it">
+<h2 id="try-it">Try it</h2>
+<noscript><p>Enable JavaScript to play. <span lang="ja">遊ぶにはJavaScriptを有効にしてください。</span></p></noscript>
+<div id="shell-gallery" class="coin-game" lang="en" hidden>
+<div class="game-settings">
+<label><span data-sg="rooms">Rooms</span><select id="sg-size"><option>2</option><option>4</option><option>6</option><option selected>8</option><option>10</option><option>12</option></select></label>
+<button id="sg-new" type="button" data-sg="new">New layout</button>
+<label><span data-sg="language">言語</span><select id="sg-language"><option value="en">English</option><option value="ja">日本語</option></select></label>
+</div>
+<p id="sg-instruction" class="sg-instruction"></p>
+<div id="sg-board" class="sg-board" role="group" aria-label="Museum / 見取り図"></div>
+<div class="sg-initial-legend" data-sg="initial"></div>
+<div id="sg-cut" role="status"></div>
+<div class="sg-stats"><span><span data-sg="used"></span> <b id="sg-used"></b></span><span><span data-sg="changed"></span> <b id="sg-changed"></b></span></div>
+<div class="game-actions"><button type="button" id="sg-undo" data-sg="undo" disabled>Undo</button><button type="button" id="sg-reset" data-sg="reset">Reset</button><button type="button" id="sg-edit">Edit initial colors</button></div>
+<p id="sg-status" role="status" aria-live="polite"></p>
+</div>
+</section>
+
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation">
+        <a href="2026-12-15.html" rel="prev">&larr; 2026/12/15</a>
+        <a href="../daily_math_puzzle.html">All Problems</a>
+    </nav>
+</body>
+</html>
