@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/12/17: stacks of picture books. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/12/17</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="book-stacks.css" type="text/css">
+    <script type="module" src="book-stacks.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-12-17" aria-current="page">2026/12/17</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/12/17</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+        <section class="paper problem-statement" lang="en" aria-labelledby="english">
+            <h2 id="english">English</h2>
+<p>Stacks of picture books stand in a row.
+In one move, choose one or more stacks and simultaneously transfer one book from each chosen stack to its immediate neighbor, either all to the right or all to the left.
+After each move, every stack must still contain at least one book.</p>
+<p>After a certain number of moves, all the stacks have the same number of books.
+Prove that if you start with the original row but place the entire leftmost stack at the far right, you can make the stacks equal in exactly the same number of moves.</p>
+</section>
+
+        <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+            <h2 id="japanese">日本語</h2>
+<p>絵本の山が横一列に並んでいる．
+1回の操作では，山を一つ以上選び，それぞれから1冊ずつ，一斉に右隣の山へ移すか，一斉に左隣の山へ移す．
+操作後もどの山にも1冊以上なければならない．</p>
+<p>何回かの操作ですべての山の冊数がそろった．
+初めの並びの左端の山を丸ごと右端に置き直してから始めても，ちょうど同じ回数の操作でそろえられることを示せ．</p>
+</section>
+
+<section aria-labelledby="try-it">
+<h2 id="try-it">Try it</h2>
+<noscript><p>Enable JavaScript to play. <span lang="ja">遊ぶにはJavaScriptを有効にしてください。</span></p></noscript>
+<div id="book-stacks" class="coin-game" lang="en" hidden>
+<div class="game-settings">
+<label><span data-bs="size">Stacks</span><select id="bs-size"><option>2</option><option>3</option><option>4</option><option>5</option><option selected>6</option></select></label>
+<button type="button" id="bs-new" data-bs="new">New arrangement</button>
+<label><span data-bs="language">言語</span><select id="bs-language"><option value="en">English</option><option value="ja">日本語</option></select></label>
+</div>
+<div class="game-settings bs-mode"><label><span data-bs="mode">Starting row</span><select id="bs-mode"><option value="0">Original row</option><option value="1">Leftmost stack moved to the right</option></select></label></div>
+<p data-bs="instruction"></p>
+<p class="bs-initial"><span data-bs="initial"></span>: <span id="bs-initial"></span></p>
+<div id="bs-board" class="bs-board" role="group"></div>
+<div class="game-actions"><button type="button" id="bs-left" data-bs="left"></button><button type="button" id="bs-right" data-bs="right"></button><button type="button" id="bs-clear" data-bs="clear"></button></div>
+<div class="bs-summary"><span><span data-bs="moves"></span>: <b id="bs-moves"></b></span><span><span data-bs="other"></span>: <b id="bs-other"></b></span></div>
+<div class="game-actions"><button type="button" id="bs-undo" data-bs="undo"></button><button type="button" id="bs-reset" data-bs="reset"></button></div>
+<p id="bs-status" role="status" aria-live="polite"></p>
+</div>
+</section>
+
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation">
+        <a href="2026-12-16.html" rel="prev">&larr; 2026/12/16</a>
+        <a href="../daily_math_puzzle.html">All Problems</a>
+    </nav>
+</body>
+</html>
