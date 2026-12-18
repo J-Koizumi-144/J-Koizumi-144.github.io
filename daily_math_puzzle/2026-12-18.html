@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/12/18: round trips between two wires. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/12/18</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="swallow-flights.css" type="text/css">
+    <script type="module" src="swallow-flights.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-12-18" aria-current="page">2026/12/18</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/12/18</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+        <section class="paper problem-statement" lang="en" aria-labelledby="english">
+            <h2 id="english">English</h2>
+<p>Two parallel wires, one above the other, each have \(n\) marked spots.
+A swallow perches on each marked spot on the upper wire.</p>
+<p>The swallows fly to the lower wire one at a time.
+Once they are all there, they fly back to the upper wire one at a time in reverse order.
+On each flight, a swallow lands on the nearest unoccupied marked spot on the other wire.</p>
+<p>Prove that no matter how the marks are placed, there is an order for the outward flights that guarantees every swallow will return to its original spot.</p>
+</section>
+
+        <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+            <h2 id="japanese">日本語</h2>
+<p>上下2本の平行な電線に，それぞれ \(n\) か所ずつ印があり，上の電線の各印にツバメが1羽ずつとまっている．</p>
+<p>ツバメは1羽ずつ下の電線に飛び移り，全羽が移ったら，行きとは逆の順番で1羽ずつ上の電線に戻る．
+行きも帰りも，空いている印のうち最も近いものにとまる．</p>
+<p>どんな印の配置でも，行きの順番をうまく決めれば，すべてのツバメが必ず元の印に戻ることを示せ．</p>
+</section>
+
+<section aria-labelledby="try-it">
+<h2 id="try-it">Try it</h2>
+<noscript><p>Enable JavaScript to play. <span lang="ja">遊ぶにはJavaScriptを有効にしてください。</span></p></noscript>
+<div id="swallow-flights" class="coin-game" lang="en" hidden>
+<div class="game-settings"><label><span data-sf="size"></span><select id="sf-size"><option>1</option><option>2</option><option>3</option><option selected>4</option><option>5</option><option>6</option></select></label>
+<button type="button" id="sf-new" data-sf="new"></button>
+<label><span data-sf="language"></span><select id="sf-language"><option value="en">English</option><option value="ja">日本語</option></select></label></div>
+<div class="game-actions"><button type="button" id="sf-edit" data-sf="edit" aria-pressed="false"></button></div>
+<div id="sf-editor" class="sf-editor" hidden></div>
+<svg id="sf-board" class="sf-board" viewBox="0 0 620 300" role="img"></svg>
+<p class="sf-order"><span data-sf="order"></span>: <b id="sf-order"></b></p>
+<div id="sf-birds" class="sf-actions"></div><div id="sf-targets" class="sf-actions"></div>
+<p><span data-sf="progress"></span>: <b id="sf-progress"></b> · <span data-sf="home"></span>: <b id="sf-home"></b></p>
+<div class="game-actions"><button type="button" id="sf-undo" data-sf="undo"></button><button type="button" id="sf-reset" data-sf="reset"></button></div>
+<p id="sf-status" role="status" aria-live="polite"></p>
+</div></section>
+
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation">
+        <a href="2026-12-17.html" rel="prev">&larr; 2026/12/17</a>
+        <a href="../daily_math_puzzle.html">All Problems</a>
+    </nav>
+</body>
+</html>
