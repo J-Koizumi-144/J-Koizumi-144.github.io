@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/12/19: rearranging tiles and perimeter. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/12/19</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="tile-perimeter.css" type="text/css">
+    <script type="module" src="tile-perimeter.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-12-19" aria-current="page">2026/12/19</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/12/19</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+        <section class="paper problem-statement" lang="en" aria-labelledby="english">
+            <h2 id="english">English</h2>
+<p>Rectangular tiles are arranged side by side in a row with no gaps and with their bottom edges aligned.
+In one move, choose any number of consecutive tiles starting at the left end of the row and reverse their order without rotating them.
+You may choose the entire row.</p>
+<p>Prove that from any initial arrangement, you can put the tiles in nondecreasing order of height from left to right without ever increasing the perimeter of the shape formed by all the tiles.</p>
+</section>
+
+        <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+            <h2 id="japanese">日本語</h2>
+<p>長方形のタイルが，下辺をそろえて横一列にすき間なく並んでいる．
+1回の操作では，左端から何枚かのタイルを続けて選び，向きは変えずに逆順に並べ直す．
+全部を選んでもよい．</p>
+<p>どんな並びからでも，タイルを合わせた図形の周の長さを一度も増やさずに，左から高さの低い順に並べ替えられることを示せ．</p>
+</section>
+
+<section aria-labelledby="try-it"><h2 id="try-it">Try it</h2>
+<noscript><p>Enable JavaScript to play. <span lang="ja">遊ぶにはJavaScriptを有効にしてください。</span></p></noscript>
+<div id="tile-perimeter" class="coin-game" lang="en" hidden>
+<div class="game-settings"><label><span data-tp="size"></span><select id="tp-size"><option>1</option><option>2</option><option>3</option><option>4</option><option selected>5</option><option>6</option><option>7</option><option>8</option></select></label><button type="button" id="tp-new" data-tp="new"></button><label><span data-tp="language"></span><select id="tp-language"><option value="en">English</option><option value="ja">日本語</option></select></label></div>
+<p class="tp-help" data-tp="help"></p><svg id="tp-board" class="tp-board" viewBox="0 0 620 330" role="img"></svg><div id="tp-ends" class="tp-ends"></div>
+<div class="game-actions"><button type="button" id="tp-reverse" data-tp="reverse"></button><button type="button" id="tp-undo" data-tp="undo"></button><button type="button" id="tp-reset" data-tp="reset"></button></div>
+<dl class="game-stats"><div><dt data-tp="perimeter"></dt><dd id="tp-perimeter"></dd></div><div><dt data-tp="delta"></dt><dd id="tp-delta"></dd></div><div><dt data-tp="moves"></dt><dd id="tp-moves"></dd></div><div><dt data-tp="increases"></dt><dd id="tp-increases"></dd></div></dl><p id="tp-status" role="status" aria-live="polite"></p></div></section>
+
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation">
+        <a href="2026-12-18.html" rel="prev">&larr; 2026/12/18</a>
+        <a href="../daily_math_puzzle.html">All Problems</a>
+    </nav>
+</body>
+</html>

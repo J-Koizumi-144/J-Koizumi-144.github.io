@@ -1,0 +1,10 @@
+#tile-perimeter .tp-board{display:block;width:100%;height:auto;margin:16px 0;overflow:visible;background:#fff;border-radius:4px}
+#tile-perimeter .tp-board text{font:26px sans-serif;fill:#222;pointer-events:none}
+#tile-perimeter .tp-complete{box-shadow:0 0 0 3px #dbc300,0 0 16px #f5dc68}
+#tile-perimeter .tp-ends{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+#tile-perimeter .tp-ends button{min-width:44px}
+#tile-perimeter button[aria-pressed="true"]{background:#cce8e6;border:2px solid #006f79;font-weight:bold}
+#tile-perimeter .game-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+#tile-perimeter .tp-help{font-size:15px}
+#tile-perimeter #tp-status{min-height:2em}
+@media(max-width:420px){#tile-perimeter{padding:12px}#tile-perimeter .tp-board text{font-size:31px}#tile-perimeter .game-settings{gap:12px}}
