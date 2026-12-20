@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/12/20: nonintersecting L-shaped paths. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/12/20</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="l-paths.css" type="text/css">
+    <script type="module" src="l-paths.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-12-20" aria-current="page">2026/12/20</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/12/20</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+        <section class="paper problem-statement" lang="en" aria-labelledby="english">
+            <h2 id="english">English</h2>
+<p>There are \(n\) red points and \(n\) blue points in the plane.
+The \(2n\) points have distinct \(x\)-coordinates and distinct \(y\)-coordinates.
+Divide them into \(n\) pairs, each consisting of one red point and one blue point.
+For each pair, draw an L-shaped path from the red point to the blue point, first horizontally and then vertically.</p>
+<p>Prove that the points can be paired so that no two paths intersect.</p>
+</section>
+
+        <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+            <h2 id="japanese">日本語</h2>
+<p>平面上に赤い点と青い点が \(n\) 個ずつある．
+\(2n\) 個の点の \(x\) 座標はすべて異なり，\(y\) 座標もすべて異なる．
+これらを赤1点と青1点からなる \(n\) 組に分け，各組の赤い点から，まず横に，次に縦に進んで青い点に至る折れ線を引く．</p>
+<p>どの2本の折れ線も交わらないように組み分けられることを示せ．</p>
+</section>
+
+<section aria-labelledby="try-it"><h2 id="try-it">Try it</h2><noscript><p>Enable JavaScript to play. <span lang="ja">遊ぶにはJavaScriptを有効にしてください。</span></p></noscript>
+<div id="l-paths" class="coin-game" lang="en" hidden><div class="game-settings"><label><span data-lp="size"></span><select id="lp-size"><option>1</option><option>2</option><option>3</option><option>4</option><option selected>5</option><option>6</option><option>7</option><option>8</option></select></label><button type="button" id="lp-new" data-lp="new"></button><label><span data-lp="language"></span><select id="lp-language"><option value="en">English</option><option value="ja">日本語</option></select></label></div>
+<p data-lp="help"></p><div id="lp-board" class="lp-board" role="group"><svg id="lp-lines" viewBox="0 0 620 620" aria-hidden="true"></svg><div id="lp-points"></div></div>
+<div class="game-actions"><button type="button" id="lp-connect" data-lp="connect"></button><button type="button" id="lp-remove" data-lp="remove"></button><button type="button" id="lp-clear" data-lp="clear"></button><button type="button" id="lp-undo" data-lp="undo"></button><button type="button" id="lp-reset" data-lp="reset"></button></div><div class="lp-options"><label><input type="checkbox" id="lp-marks"><span data-lp="marks"></span></label></div><dl class="game-stats"><div><dt data-lp="paired"></dt><dd id="lp-paired"></dd></div><div><dt data-lp="crossings"></dt><dd id="lp-crossings"></dd></div></dl><p id="lp-status" role="status" aria-live="polite"></p></div></section>
+
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation">
+        <a href="2026-12-19.html" rel="prev">&larr; 2026/12/19</a>
+        <a href="../daily_math_puzzle.html">All Problems</a>
+    </nav>
+</body>
+</html>

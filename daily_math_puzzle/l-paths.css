@@ -1,0 +1,11 @@
+#l-paths .lp-board{position:relative;aspect-ratio:1;max-width:640px;margin:20px auto;background:#fafbf9;border:1px solid #bbb;border-radius:6px;box-sizing:border-box}
+#l-paths .lp-board svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+#l-paths .lp-board button{position:absolute;transform:translate(-50%,-50%);width:36px;height:36px;min-height:36px;padding:0;border-radius:50%;background:#c64338;color:white;border:2px solid white;box-shadow:0 0 0 1px #555;font-size:15px;line-height:1}
+#l-paths .lp-board button.lp-blue{background:#0072b2;border-radius:5px}
+#l-paths .lp-board button[aria-pressed=true]{outline:3px solid #d5a600;outline-offset:3px}
+#l-paths .lp-board.lp-complete{box-shadow:0 0 0 3px #e1c44d,0 0 16px #e1c44d66}
+#l-paths .game-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+#l-paths .lp-options{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0}
+#l-paths .lp-options label{display:flex;gap:8px;align-items:center}
+#l-paths #lp-status{min-height:1.65em}
+@media(max-width:400px){#l-paths{padding:10px}#l-paths .lp-board button{width:30px;height:30px;min-height:30px;font-size:12px}#l-paths .game-settings{gap:8px}}
