@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/12/21: reversing four corners. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/12/21</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="corner-flips.css" type="text/css">
+    <script type="module" src="corner-flips.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-12-21" aria-current="page">2026/12/21</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/12/21</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+        <section class="paper problem-statement" lang="en" aria-labelledby="english">
+            <h2 id="english">English</h2>
+<p>A rectangular grid is colored black and white so that every row and every column has equally many black and white cells.</p>
+<p>Choose two rows and two columns.
+If the four cells at their intersections form a checkerboard pattern, you may reverse the colors of all four, provided that each of the upper two cells currently has its original color.</p>
+<p>Prove that no matter which moves you make, if you keep playing as long as possible, every cell will eventually have the opposite of its original color.</p>
+</section>
+
+        <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+            <h2 id="japanese">日本語</h2>
+<p>長方形の方眼を，どの行もどの列も白黒同数になるように塗る．</p>
+<p>2行と2列を選び，交わる4マスが市松模様なら，その4マスの白黒を反転できる．
+ただし，上の2マスはそれぞれ初めと同じ色でなければならない．</p>
+<p>どのように操作を続けても，やがてすべてのマスが初めと逆の色になることを示せ．</p>
+</section>
+
+<section aria-labelledby="try-it"><h2 id="try-it">Try it</h2><noscript><p>Enable JavaScript to play. <span lang="ja">遊ぶにはJavaScriptを有効にしてください。</span></p></noscript>
+<div id="corner-flips" class="coin-game" lang="en" hidden><div class="game-settings"><label><span data-cf="rows"></span><select id="cf-rows"><option>2</option><option selected>4</option><option>6</option></select></label><label><span data-cf="cols"></span><select id="cf-cols"><option>2</option><option selected>4</option><option>6</option></select></label><button id="cf-new" type="button" data-cf="new"></button><label><span data-cf="language"></span><select id="cf-language"><option value="en">English</option><option value="ja">日本語</option></select></label></div><p data-cf="help"></p><div class="cf-boards"><figure><figcaption data-cf="initial"></figcaption><div id="cf-initial" class="cf-grid" role="group"></div></figure><figure><figcaption data-cf="current"></figcaption><div id="cf-current" class="cf-grid" role="group"></div></figure></div><div class="game-actions"><button type="button" id="cf-flip" data-cf="flip"></button><button type="button" id="cf-clear" data-cf="clear"></button><button type="button" id="cf-undo" data-cf="undo"></button><button type="button" id="cf-reset" data-cf="reset"></button></div><dl class="game-stats"><div><dt data-cf="moves"></dt><dd id="cf-moves"></dd></div><div><dt data-cf="changed"></dt><dd id="cf-changed"></dd></div></dl><p id="cf-status" role="status" aria-live="polite"></p></div></section>
+
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation">
+        <a href="2026-12-20.html" rel="prev">&larr; 2026/12/20</a>
+        <a href="../daily_math_puzzle.html">All Problems</a>
+    </nav>
+</body>
+</html>
