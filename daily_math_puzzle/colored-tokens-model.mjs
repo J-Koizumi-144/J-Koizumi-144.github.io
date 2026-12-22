@@ -1,0 +1,4 @@
+export function initial(m,n){if(![m,n].every(x=>Number.isInteger(x)&&x>=1&&x<=3))throw Error('Invalid size');return {[-m]:[2*m+1,0],[n]:[0,2*n+1]};}
+export function legal(board,x,left,right){if(!Number.isInteger(x)||![left,right].every(c=>c===0||c===1))return false;const a=board[x]||[0,0];return a[0]>=(left===0)+(right===0)&&a[1]>=(left===1)+(right===1);}
+export function move(board,x,left,right){if(!legal(board,x,left,right))return null;const b=structuredClone(board);b[x][left]--;b[x][right]--;b[x-1]??=[0,0];b[x+1]??=[0,0];b[x-1][left]++;b[x+1][right]++;for(const k of Object.keys(b))if(b[k][0]+b[k][1]===0)delete b[k];return b;}
+export function stats(board){const a=Object.values(board);return {mixed:a.filter(v=>v[0]&&v[1]).length,large:a.filter(v=>v[0]+v[1]>=3).length,canMove:a.some(v=>v[0]+v[1]>=2)};}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/12/22: red and blue tokens on a number line. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/12/22</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="colored-tokens.css" type="text/css">
+    <script type="module" src="colored-tokens.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-12-22" aria-current="page">2026/12/22</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/12/22</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+        <section class="paper problem-statement" lang="en" aria-labelledby="english">
+            <h2 id="english">English</h2>
+<p>Let \(m\) and \(n\) be positive integers.
+On a number line, place \(2m+1\) red tokens at \(-m\) and \(2n+1\) blue tokens at \(n\).</p>
+<p>In one move, choose two tokens at the same position and move one of them one unit to the left and the other one unit to the right.</p>
+<p>Prove that after any sequence of moves, if three or more tokens occupy the same position, they are all the same color.</p>
+</section>
+
+        <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+            <h2 id="japanese">日本語</h2>
+<p>\(m,n\) を正の整数とする．
+数直線上の \(-m\) に赤い駒を \(2m+1\) 個，\(n\) に青い駒を \(2n+1\) 個置く．</p>
+<p>1回の操作では，同じ位置にある駒を2個選び，一方を左に1，もう一方を右に1動かす．</p>
+<p>どのように操作を繰り返しても，同じ位置に駒が3個以上あれば，それらはすべて同じ色であることを示せ．</p>
+</section>
+
+<section aria-labelledby="try-it"><h2 id="try-it">Try it</h2><noscript><p>Enable JavaScript to play. <span lang="ja">遊ぶにはJavaScriptを有効にしてください。</span></p></noscript><div id="colored-tokens" class="coin-game" lang="en" hidden><div class="game-settings"><label>m <select id="ct-m"><option>1</option><option selected>2</option><option>3</option></select></label><label>n <select id="ct-n"><option selected>1</option><option>2</option><option>3</option></select></label><label><span data-ct="language"></span><select id="ct-language"><option value="en">English</option><option value="ja">日本語</option></select></label></div><p data-ct="help"></p><p data-ct="legend"></p><div id="ct-positions" class="ct-positions"></div><div class="ct-choice"><span><span data-ct="position"></span> <strong id="ct-selected"></strong></span><label><span data-ct="left"></span><select id="ct-left"><option value="0"></option><option value="1"></option></select></label><label><span data-ct="right"></span><select id="ct-right"><option value="0"></option><option value="1"></option></select></label></div><div class="game-actions"><button type="button" id="ct-move" data-ct="move"></button><button type="button" id="ct-undo" data-ct="undo"></button><button type="button" id="ct-reset" data-ct="reset"></button></div><dl class="game-stats"><div><dt data-ct="moves"></dt><dd id="ct-moves"></dd></div><div><dt data-ct="mixed"></dt><dd id="ct-mixed"></dd></div><div><dt data-ct="large"></dt><dd id="ct-large"></dd></div></dl><label><input type="checkbox" id="ct-highlight"><span data-ct="highlight"></span></label><p class="ct-key"><span data-ct="mixedKey"></span><span data-ct="largeKey"></span></p><p id="ct-status" role="status" aria-live="polite"></p></div></section>
+
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation">
+        <a href="2026-12-21.html" rel="prev">&larr; 2026/12/21</a>
+        <a href="../daily_math_puzzle.html">All Problems</a>
+    </nav>
+</body>
+</html>
