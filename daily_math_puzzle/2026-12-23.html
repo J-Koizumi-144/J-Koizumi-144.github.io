@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/12/23: red and blue dots on circular stickers. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/12/23</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="sticker-order.css" type="text/css">
+    <script type="module" src="sticker-order.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-12-23" aria-current="page">2026/12/23</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/12/23</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+        <section class="paper problem-statement" lang="en" aria-labelledby="english">
+            <h2 id="english">English</h2>
+<p>Several circular stickers, which may vary in size, are to be placed on a sheet of paper one at a time.
+Each sticker has a red dot at its leftmost point and a blue dot at its rightmost point.</p>
+<p>The position of each sticker is fixed in advance, and no two dots coincide.
+A dot covered by a later sticker is hidden, even if it lies on the edge of that sticker.</p>
+<p>Prove that the stickers can be placed in an order such that, once all the stickers are in place, at least one dot on each sticker is visible and the numbers of visible red and blue dots differ by at most one.</p>
+</section>
+
+        <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+            <h2 id="japanese">日本語</h2>
+<p>円形のシールを何枚か，紙の上に1枚ずつ貼る．
+シールの大きさは同じでなくてもよい．
+どのシールにも左端に赤い点，右端に青い点が一つずつ付いている．</p>
+<p>各シールを貼る位置は決まっており，点どうしは重ならない．
+あとから貼ったシールに覆われた点は，そのふちに重なった場合も見えなくなる．</p>
+<p>全部貼り終えたときに，どのシールでも少なくとも一方の点が見え，見える赤い点と青い点の個数の差が1以下になるように，貼る順番を決められることを示せ．</p>
+</section>
+
+<section aria-labelledby="try-it"><h2 id="try-it">Try it</h2>
+<noscript><p>Enable JavaScript to play. <span lang="ja">遊ぶにはJavaScriptを有効にしてください。</span></p></noscript>
+<div id="sticker-order" class="coin-game" lang="en" hidden>
+<div class="game-settings"><label><span data-so="count"></span> <select id="so-count"><option>2</option><option>3</option><option>4</option><option>5</option><option selected>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label><label><span data-so="language"></span> <select id="so-language"><option value="en">English</option><option value="ja">日本語</option></select></label><button type="button" id="so-new" data-so="new"></button></div>
+<p data-so="help"></p><svg id="so-board" class="so-board" viewBox="0 0 670 390" role="img"></svg>
+<p class="so-heading" data-so="order"></p><ol id="so-order" class="so-order"></ol>
+<p><span data-so="selected"></span>: <strong id="so-selected"></strong></p>
+<div class="game-actions"><button type="button" id="so-earlier" data-so="earlier"></button><button type="button" id="so-later" data-so="later"></button><button type="button" id="so-undo" data-so="undo"></button><button type="button" id="so-reset" data-so="reset"></button></div>
+<dl class="game-stats"><div><dt data-so="red"></dt><dd id="so-red"></dd></div><div><dt data-so="blue"></dt><dd id="so-blue"></dd></div><div><dt data-so="difference"></dt><dd id="so-difference"></dd></div></dl>
+<p><span data-so="hidden"></span>: <strong id="so-hidden"></strong></p><p id="so-status" role="status" aria-live="polite"></p>
+</div></section>
+
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation">
+        <a href="2026-12-22.html" rel="prev">&larr; 2026/12/22</a>
+        <a href="../daily_math_puzzle.html">All Problems</a>
+    </nav>
+</body>
+</html>

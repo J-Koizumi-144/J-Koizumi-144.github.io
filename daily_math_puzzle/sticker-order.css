@@ -1,0 +1,13 @@
+#sticker-order .so-board{width:100%;height:auto;display:block;background:#fafaf6;border:2px solid #c7ceca;border-radius:12px;box-sizing:border-box;margin:12px 0}
+#sticker-order .so-board.complete{border-color:#b9b000;box-shadow:0 0 12px #e6d82b88}
+#sticker-order .so-board circle{vector-effect:non-scaling-stroke}
+#sticker-order .so-board text{font:600 20px system-ui;fill:#343c40;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+#sticker-order .so-order{display:flex;flex-wrap:wrap;gap:7px;padding:0;list-style:none;margin:10px 0 14px}
+#sticker-order .so-order button{min-width:48px;min-height:48px;display:flex;align-items:center;justify-content:center;gap:6px;border-bottom:5px solid var(--swatch);font-weight:bold}
+#sticker-order .so-order button[aria-pressed=true]{outline:3px solid #007d82;outline-offset:1px;background:#e6f5f4}
+#sticker-order .so-order .so-dot{display:inline-block;width:8px;height:8px;border:1px solid #fff;border-radius:50%}
+#sticker-order .so-order .so-red{background:#cf3d43}#sticker-order .so-order .so-blue{background:#0072b2}
+#sticker-order .so-heading{margin-bottom:6px}#sticker-order .game-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#sticker-order .game-stats dd{font-size:1.35rem}#sticker-order .game-settings{gap:12px}#sticker-order .game-actions{margin:12px 0}
+#sticker-order #so-status{min-height:1.5em}#sticker-order #so-hidden{overflow-wrap:anywhere}
+@media(max-width:400px){#sticker-order .game-stats dt{font-size:.85rem}#sticker-order .so-order{gap:8px}}
