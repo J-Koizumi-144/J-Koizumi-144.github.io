@@ -1,0 +1,8 @@
+#falling-blocks .fb-board{display:block;width:100%;height:auto;margin:1rem 0;background:#fff}
+#falling-blocks .game-settings,#falling-blocks .game-actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+#falling-blocks label{display:inline-flex;gap:.4rem;align-items:center;flex-wrap:wrap}
+#falling-blocks button,#falling-blocks select{min-height:44px;max-width:100%;font:inherit}
+#falling-blocks .game-actions{margin:.8rem 0}
+#falling-blocks .game-stats{display:flex;flex-wrap:wrap;gap:.8rem}
+#falling-blocks .game-stats>div{flex:1;min-width:100px}
+#falling-blocks #fb-status{min-height:1.5em}

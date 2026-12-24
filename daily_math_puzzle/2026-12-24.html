@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/12/24: blocks dropped in reverse order. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/12/24</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="falling-blocks.css" type="text/css">
+    <script type="module" src="falling-blocks.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-12-24" aria-current="page">2026/12/24</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/12/24</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+        <section class="paper problem-statement" lang="en" aria-labelledby="english">
+            <h2 id="english">English</h2>
+<p>Drop rectangular blocks straight down into a grid, one at a time.
+Each block is one square high, a whole number of squares wide, and aligned with the grid.
+It stays horizontal and stops as soon as at least one square rests on the floor or on another block.</p>
+<p>Leave the blocks in place and drop a copy of each block in reverse order, at the same horizontal position as the original.
+Prove that the height of the stack doubles.</p>
+</section>
+
+        <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+            <h2 id="japanese">日本語</h2>
+<p>高さ1マスの長方形のブロックを，方眼の目に合わせて1個ずつ真下に落とす．
+底やほかのブロックに1マスでも乗ると，水平のまま止まる．</p>
+<p>その上に，各ブロックと同じものを1個ずつ，元と同じ横位置から逆の順番で落とす．
+全体の高さがちょうど2倍になることを示せ．</p>
+</section>
+
+<section aria-labelledby="try-it"><h2 id="try-it">Try it</h2><noscript><p>Enable JavaScript to play. <span lang="ja">遊ぶにはJavaScriptを有効にしてください。</span></p></noscript>
+<div id="falling-blocks" class="coin-game" lang="en" hidden>
+<div class="game-settings"><label><span data-fb="language"></span> <select id="fb-language"><option value="en">English</option><option value="ja">日本語</option></select></label></div>
+<p data-fb="help"></p><div class="game-settings"><label><span data-fb="left"></span> <select id="fb-left"><option selected>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label><label><span data-fb="right"></span> <select id="fb-right"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label></div><svg id="fb-board" class="fb-board" role="img"></svg><p><span data-fb="next"></span>: <strong id="fb-next"></strong></p><div class="game-actions"><button type="button" id="fb-drop" data-fb="drop"></button><button type="button" id="fb-reverse" data-fb="reverse"></button><button type="button" id="fb-same" data-fb="same"></button><button type="button" id="fb-base" data-fb="base"></button><button type="button" id="fb-undo" data-fb="undo"></button><button type="button" id="fb-reset" data-fb="reset"></button><button type="button" id="fb-random" data-fb="random"></button><button type="button" id="fb-clear" data-fb="clear"></button></div><dl class="game-stats"><div><dt data-fb="first"></dt><dd id="fb-first"></dd></div><div><dt data-fb="current"></dt><dd id="fb-current"></dd></div><div><dt data-fb="count"></dt><dd id="fb-count"></dd></div></dl><p id="fb-status" role="status" aria-live="polite"></p></div></section>
+
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation">
+        <a href="2026-12-23.html" rel="prev">&larr; 2026/12/23</a>
+        <a href="../daily_math_puzzle.html">All Problems</a>
+    </nav>
+</body>
+</html>
