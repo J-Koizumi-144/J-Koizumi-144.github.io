@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/12/25: red-marked cups and salt water. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/12/25</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="salt-cups.css" type="text/css">
+    <script type="module" src="salt-cups.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-12-25" aria-current="page">2026/12/25</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/12/25</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+        <section class="paper problem-statement" lang="en" aria-labelledby="english">
+            <h2 id="english">English</h2>
+<p>Cups are arranged in a circle, and an odd number of them have a red mark.
+No two marked cups are adjacent.
+Initially, the marked cups contain salt water and the others contain pure water.
+Each cup holds the same mass of liquid.
+The concentration of salt, expressed as a percentage by mass, may vary from one marked cup to another.</p>
+<p>In each of a finite number of steps, you choose two adjacent cups, mix all their contents, and divide the mixture equally between them.
+You record the positions of the two cups chosen at each step, in order.</p>
+<p>Prove that this record and the final salt concentration in each marked cup uniquely determine the initial salt concentration in each marked cup.</p>
+</section>
+
+        <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+            <h2 id="japanese">日本語</h2>
+<p>円形に並べたコップのうち，奇数個に赤い印が付いている．
+印のあるコップどうしは隣り合っていない．
+初め，印のあるコップには食塩水，ほかのコップには真水が入っている．
+中身の重さはどのコップも同じで，食塩水の質量パーセント濃度はコップごとに違ってもよい．</p>
+<p>隣り合う2個のコップを選び，中身をすべて混ぜてから，その2個に等分して戻す操作を何回か行う．
+各回に選んだ2個の位置を順に記録しておく．</p>
+<p>この記録と，印のある各コップの最後の濃度だけから，印のある各コップの初めの濃度が一意に決まることを示せ．</p>
+</section>
+
+        <section aria-labelledby="try-it"><h2 id="try-it">Try it</h2><noscript><p>Enable JavaScript to play. <span lang="ja">遊ぶにはJavaScriptを有効にしてください。</span></p></noscript>
+<div id="salt-cups" class="coin-game" lang="en" hidden>
+<div class="game-settings"><label><span data-sc="language"></span> <select id="sc-language"><option value="en">English</option><option value="ja">日本語</option></select></label><label><span data-sc="cups"></span> <select id="sc-cups"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option selected>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option></select></label><label><span data-sc="marks"></span> <select id="sc-marks"><option>1</option><option selected>3</option></select></label></div>
+<p data-sc="help"></p><div id="sc-ring" class="sc-ring"><div class="sc-center"><span data-sc="steps"></span><strong id="sc-steps">0</strong></div></div>
+<div class="game-actions"><button id="sc-mix" data-sc="mix" type="button"></button><button id="sc-clear" data-sc="clear" type="button"></button><button id="sc-undo" data-sc="undo" type="button"></button><button id="sc-reset" data-sc="reset" type="button"></button><button id="sc-random" data-sc="random" type="button"></button></div><p id="sc-status" role="status" aria-live="polite"></p><h3 data-sc="concentration"></h3><ul id="sc-values" class="sc-values"></ul><details open><summary data-sc="record"></summary><ol id="sc-record" class="sc-record"></ol></details><details><summary data-sc="initial"></summary><p id="sc-initial" class="sc-initial"></p></details></div></section>
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation"><a href="2026-12-24.html" rel="prev">&larr; 2026/12/24</a><a href="../daily_math_puzzle.html">All Problems</a></nav>
+</body>
+</html>

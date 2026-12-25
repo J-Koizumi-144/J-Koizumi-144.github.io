@@ -1,0 +1,9 @@
+export function fraction(a,b=1n){a=BigInt(a);b=BigInt(b);if(b<=0n)throw Error('Invalid denominator');let x=a<0n?-a:a,y=b;while(y){[x,y]=[y,x%y];}return [a/x,b/x];}
+export function mean(a,b){return fraction(a[0]*b[1]+b[0]*a[1],2n*a[1]*b[1]);}
+export function format(a){return a[1]===1n?String(a[0]):`${a[0]}/${a[1]}`;}
+export function adjacent(n,a,b){return Number.isInteger(a)&&Number.isInteger(b)&&a>=0&&b>=0&&a<n&&b<n&&a!==b&&(Math.abs(a-b)===1||Math.abs(a-b)===n-1);}
+export function makeState(n,marks,values){if(!Number.isInteger(n)||n<2||n>12||marks.length%2!==1||new Set(marks).size!==marks.length||values.length!==marks.length||marks.some(i=>!Number.isInteger(i)||i<0||i>=n)||marks.some((i,k)=>marks.some((j,l)=>k!==l&&adjacent(n,i,j)))||values.some(v=>!Number.isInteger(v)||v<1||v>25))throw Error('Invalid cups');const current=Array.from({length:n},()=>fraction(0));marks.forEach((i,k)=>current[i]=fraction(values[k]));return {n,marks:[...marks],initial:current,current,history:[]};}
+export function mix(s,a,b){if(!adjacent(s.n,a,b))throw Error('Choose adjacent cups');const current=s.current.slice();current[a]=current[b]=mean(current[a],current[b]);return {...s,current,history:[...s.history,{pair:[a,b],previous:s.current}]};}
+export function undo(s){if(!s.history.length)return s;return {...s,current:s.history.at(-1).previous,history:s.history.slice(0,-1)};}
+export function reset(s){return {...s,current:s.initial,history:[]};}
+export function randomState(n,m,rng=Math.random){if(m%2!==1||m<1||m>Math.floor(n/2))throw Error('Invalid marks');const gaps=Array(m).fill(2);for(let k=2*m;k<n;k++)gaps[Math.floor(rng()*m)]++;let pos=Math.floor(rng()*n);const marks=[];for(const g of gaps){marks.push(pos);pos=(pos+g)%n;}marks.sort((a,b)=>a-b);return makeState(n,marks,marks.map(()=>1+Math.floor(rng()*12)));}
