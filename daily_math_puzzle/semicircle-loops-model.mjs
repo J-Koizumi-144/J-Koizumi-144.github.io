@@ -1,0 +1,7 @@
+export const sortedPair=(a,b)=>a<b?[a,b]:[b,a];
+export function crosses([a,b],[c,d]){return a<c&&c<b&&b<d||c<a&&a<d&&d<b;}
+export function canConnect(n,blue,a,b){if(!Number.isInteger(a)||!Number.isInteger(b)||a<0||b<0||a>=n||b>=n||a===b)return false;const pair=sortedPair(a,b);return !blue.some(p=>p.includes(a)||p.includes(b)||crosses(p,pair));}
+export function connect(n,blue,a,b){return canConnect(n,blue,a,b)?[...blue.map(p=>[...p]),sortedPair(a,b)]:null;}
+export function matching(n,rng=Math.random,offset=0){if(n===0)return [];const k=Math.floor(rng()*(n/2))*2+1;return [[offset,offset+k],...matching(k-1,rng,offset+1),...matching(n-k-1,rng,offset+k+1)];}
+export function create(n=6,random=false){if(![2,4,6,8,10].includes(n))throw new RangeError('Invalid point count');const positions=[0];for(let i=1;i<n;i++)positions.push(positions.at(-1)+(random?2+Math.floor(Math.random()*2):1));return {positions,red:!random&&n===6?[[0,3],[1,2],[4,5]]:matching(n),blue:[]};}
+export function stats(state,gap=0){const{positions:x,red,blue}=state,n=x.length,parent=Array.from({length:n},(_,i)=>i);const find=a=>parent[a]===a?a:parent[a]=find(parent[a]);for(const[a,b]of[...red,...blue])parent[find(a)]=find(b);const complete=blue.length===n/2;return {complete,loops:complete?new Set(parent.map((_,i)=>find(i))).size:null,blueDiameter:blue.reduce((s,[a,b])=>s+x[b]-x[a],0),totalDiameter:[...red,...blue].reduce((s,[a,b])=>s+x[b]-x[a],0),intersections:blue.filter(([a,b])=>a<=gap&&gap<b).length};}
