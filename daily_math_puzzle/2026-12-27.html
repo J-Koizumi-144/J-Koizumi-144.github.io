@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/12/27: simultaneous pencil swaps. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/12/27</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="pencil-swaps.css" type="text/css">
+    <script type="module" src="pencil-swaps.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-12-27" aria-current="page">2026/12/27</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/12/27</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+        <section class="paper problem-statement" lang="en" aria-labelledby="english">
+            <h2 id="english">English</h2>
+<p>Let \(n\) be a positive integer.
+There are \(n\) pencils of each of \(n\) colors, distributed among \(n\) pencil cases with \(n\) pencils in each.</p>
+<p>In one round, choose one or more disjoint pairs of cases.
+For each pair, choose one pencil from each case and swap the two pencils.
+All swaps take place simultaneously.</p>
+<p>Find, in terms of \(n\), the least \(t\) such that, from any initial distribution, every case can be made to contain all \(n\) colors in at most \(t\) rounds.</p>
+</section>
+
+        <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+            <h2 id="japanese">日本語</h2>
+<p>\(n\) を正の整数とする．
+\(n\) 色の色鉛筆が各 \(n\) 本あり，\(n\) 個の筆箱に \(n\) 本ずつ入っている．</p>
+<p>1回の操作では，筆箱をいくつか選んで2個ずつの組に分ける．
+各組で両方の筆箱から色鉛筆を1本ずつ選び，すべての組で一斉に交換する．</p>
+<p>どんな入れ方から始めても，\(t\) 回以内の操作ですべての筆箱に全色をそろえられるような最小の \(t\) を，\(n\) で表せ．</p>
+</section>
+
+        <section aria-labelledby="try-it">
+  <h2 id="try-it">Try it</h2>
+  <noscript><p>Enable JavaScript to play. <span lang="ja">操作機能を使うには JavaScript を有効にしてください．</span></p></noscript>
+  <div id="pencil-swaps" class="coin-game" lang="en" hidden>
+    <div class="game-settings">
+      <label><span data-ps="language"></span> <select id="ps-language"><option value="en">English</option><option value="ja">日本語</option></select></label>
+      <label><span data-ps="size"></span> <select id="ps-size"><option>1</option><option>2</option><option>3</option><option selected>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
+    </div>
+    <p data-ps="help"></p>
+    <dl class="ps-stats"><div><dt data-ps="rounds"></dt><dd id="ps-rounds">0</dd></div><div><dt data-ps="complete"></dt><dd id="ps-complete"></dd></div><div><dt data-ps="pending"></dt><dd id="ps-pending">0</dd></div></dl>
+    <div id="ps-cases" class="ps-cases"></div>
+    <div class="game-actions"><button id="ps-add" data-ps="add"></button><button id="ps-clear" data-ps="clear"></button></div>
+    <ul id="ps-pairs" class="ps-pairs"></ul><p id="ps-empty" data-ps="empty"></p>
+    <div class="game-actions"><button id="ps-execute" data-ps="execute"></button><button id="ps-undo" data-ps="undo"></button><button id="ps-reset" data-ps="reset"></button><button id="ps-random" data-ps="random"></button></div>
+    <p id="ps-status" role="status" aria-live="polite"></p>
+  </div>
+</section>
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation"><a href="2026-12-26.html" rel="prev">&larr; 2026/12/26</a><a href="../daily_math_puzzle.html">All Problems</a></nav>
+</body>
+</html>

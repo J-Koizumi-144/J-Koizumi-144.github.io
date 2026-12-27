@@ -1,0 +1,22 @@
+#pencil-swaps .ps-cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0}
+#pencil-swaps .ps-case{border:2px solid #8f969b;border-radius:12px;padding:12px;background:#f7f8f8;min-width:0}
+#pencil-swaps .ps-case h3{font-size:1rem;font-weight:normal;margin:0 0 10px;display:flex;justify-content:space-between;gap:8px}
+#pencil-swaps .ps-case[data-complete=true]{border-color:#5d941c;box-shadow:0 0 0 2px #c5de8b}
+#pencil-swaps .ps-case[data-pending=true]{background:#edf6fa;border-style:dashed}
+#pencil-swaps .ps-pencils{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+#pencil-swaps .ps-pencil{width:48px;height:90px;padding:5px;border:2px solid transparent;border-radius:8px;background:transparent;display:flex;justify-content:center;align-items:center;cursor:pointer}
+#pencil-swaps .ps-pencil:disabled{cursor:default;opacity:.7}
+#pencil-swaps .ps-pencil[aria-pressed=true]{border-color:#0072b2;background:#e0f2fa}
+#pencil-swaps .ps-pencil:focus-visible{outline:3px solid #b15300;outline-offset:2px}
+#pencil-swaps .ps-pencil-shape{position:relative;display:flex;align-items:center;justify-content:center;background:var(--pencil);border:1px solid #383838;border-radius:2px;width:28px;height:54px;margin-top:15px;box-shadow:inset 5px 0 #ffffff33,inset -5px 0 #00000011}
+#pencil-swaps .ps-pencil-shape:before{content:'';position:absolute;top:-17px;left:-1px;border-left:14px solid transparent;border-right:14px solid transparent;border-bottom:17px solid #d9b989}
+#pencil-swaps .ps-pencil-shape:after{content:'';position:absolute;top:-17px;left:8px;border-left:5px solid transparent;border-right:5px solid transparent;border-bottom:7px solid var(--pencil)}
+#pencil-swaps .ps-color-number{border-radius:50%;background:#fff;color:#222;font:600 13px/20px sans-serif;width:20px;height:20px;text-align:center}
+#pencil-swaps .ps-stats{display:flex;flex-wrap:wrap;justify-content:space-around;gap:14px;margin:16px 0}
+#pencil-swaps .ps-stats>div{text-align:center}#pencil-swaps .ps-stats dt{font-size:.9rem}#pencil-swaps .ps-stats dd{margin:4px 0;font-size:1.3rem}
+#pencil-swaps .ps-pairs{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:12px 0}
+#pencil-swaps .ps-pairs button{min-height:44px;padding:6px 12px;white-space:normal}
+#pencil-swaps .game-actions{flex-wrap:wrap}#pencil-swaps .game-actions button,#pencil-swaps select{min-height:44px}
+#pencil-swaps #ps-status{min-height:1.5em}#pencil-swaps #ps-execute{background:#0072b2;color:white;border-color:#0072b2}#pencil-swaps #ps-execute:disabled{opacity:.45}
+#pencil-swaps[data-complete=true]{box-shadow:0 0 0 3px #c5de8b}
+@media(max-width:600px){#pencil-swaps .ps-cases{grid-template-columns:1fr}#pencil-swaps .ps-case{padding:10px}#pencil-swaps .ps-pencil{width:46px}#pencil-swaps .ps-pencils{gap:4px}}
