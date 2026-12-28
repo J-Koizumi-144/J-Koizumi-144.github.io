@@ -1,0 +1,27 @@
+#flashing-buttons .fb-buttons{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:14px;margin:20px 0}
+#flashing-buttons .fb-card{border:1px solid #bbc5cd;border-radius:10px;padding:12px 8px;display:flex;align-items:center;flex-direction:column;gap:9px;min-width:0;background:#f8fafb}
+#flashing-buttons .fb-lamp{--color:#0072b2;width:62px;height:54px;border:3px solid #42515e;border-radius:50%;background:var(--color);box-shadow:0 5px 0 #97a2ab;color:#fff;display:grid;place-content:center;font:600 20px/1.2 sans-serif}
+#flashing-buttons .fb-lamp[data-red=true]{--color:#b83e3e}
+#flashing-buttons .fb-lamp[data-on=true]{background:#fff7ad;color:#222;box-shadow:0 5px 0 #97a2ab,0 0 0 5px #f3d75e,0 0 18px #e5be31}
+#flashing-buttons .fb-card label{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:.9rem;text-align:center}
+#flashing-buttons .fb-card select{min-width:72px;max-width:100%}
+#flashing-buttons .fb-count{font-size:.85rem;min-height:1.5em}
+#flashing-buttons .fb-playback{border-block:1px solid #ccc;padding:10px 0;margin:18px 0}
+#flashing-buttons .fb-playback p{margin:8px 0;overflow-wrap:anywhere}
+#flashing-buttons #fb-current{font-size:.9rem;min-height:1.5em}
+#flashing-buttons #fb-status{font-weight:600;min-height:1.65em}
+#flashing-buttons[data-valid=true] #fb-status{color:#087b7f}
+#flashing-buttons h3{font-size:1.1rem;margin:20px 0 8px}
+#flashing-buttons .fb-note{font-size:.85rem;margin:6px 0 12px}
+#flashing-buttons .fb-row{padding:12px 0;border-top:1px solid #e0e4e7;min-width:0}
+#flashing-buttons .fb-row h4{font-size:.95rem;margin:0 0 7px;font-weight:normal}
+#flashing-buttons .fb-times{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+#flashing-buttons .fb-event{border:1px solid #b7c6d0;border-radius:4px;min-width:28px;padding:2px 6px;text-align:center;font:15px/1.7 sans-serif;background:#f4f8fa}
+#flashing-buttons .fb-event[data-overlap=true]{border:2px solid #a15923;background:#fff0df;padding:1px 5px}
+#flashing-buttons .fb-event[data-current=true]{outline:3px solid #087b7f;outline-offset:1px}
+#flashing-buttons .fb-cycle{display:grid;grid-template-columns:64px minmax(0,1fr);gap:8px;margin:8px 0;align-items:start}
+#flashing-buttons .fb-range{font-size:.8rem;color:#4e5961;line-height:1.8}
+#flashing-buttons .game-settings{justify-content:flex-start;gap:12px 18px}
+#flashing-buttons .game-settings label{font-size:.95rem}
+#flashing-buttons button,#flashing-buttons select{min-height:44px}
+@media(max-width:520px){#flashing-buttons .fb-buttons{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#flashing-buttons .fb-cycle{grid-template-columns:1fr;gap:2px}#flashing-buttons .fb-instruction{font-size:.95rem}}

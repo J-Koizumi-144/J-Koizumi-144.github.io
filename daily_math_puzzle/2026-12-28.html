@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/12/28: flashing buttons. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/12/28</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="flashing-buttons.css" type="text/css">
+    <script type="module" src="flashing-buttons.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-12-28" aria-current="page">2026/12/28</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/12/28</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+        <section class="paper problem-statement" lang="en" aria-labelledby="english">
+            <h2 id="english">English</h2>
+<p>There are \(n\) blue buttons and one red button, where \(n\geq2\).
+Pressing a button makes every button flash once.
+The button you press flashes immediately.
+All buttons of the other color flash one second later, and all other buttons of the same color flash two seconds later.</p>
+<p>Let \(T\) be a positive integer.
+For each button, choose a time from \(0,1,\ldots,T-1\) seconds for the first press.
+Keep pressing that button every \(T\) seconds after that.
+Several buttons may be pressed at the same time.</p>
+<p>At each button, flashes caused by pressing different buttons must never occur at the same time.
+Find the smallest possible \(T\) in terms of \(n\).</p>
+</section>
+
+        <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+            <h2 id="japanese">日本語</h2>
+<p>赤いボタンが1個，青いボタンが \(n\) 個ある（\(n\geq2\)）．
+ボタンを一つ押すと，押したボタンはすぐに，色の違うボタンは1秒後に，同じ色のほかのボタンは2秒後に，それぞれ1回光る．</p>
+<p>\(T\) を正の整数とする．
+ボタンごとに \(0,1,\ldots,T-1\) 秒の中から最初に押す時刻を選び，以後は \(T\) 秒ごとに繰り返し押す．
+複数のボタンを同時に押してもよい．</p>
+<p>どのボタンでも，別々のボタンを押したことで光る時刻が重ならないようにしたい．
+\(T\) の最小値を \(n\) で表せ．</p>
+</section>
+
+        <section aria-labelledby="try-it">
+  <h2 id="try-it">Try it</h2>
+  <noscript><p>Enable JavaScript to play. <span lang="ja">操作機能を使うには JavaScript を有効にしてください．</span></p></noscript>
+  <div id="flashing-buttons" class="coin-game" lang="en" hidden>
+    <div class="game-settings">
+      <label><span data-label="language">言語</span><select id="fb-language" aria-label="Language / 言語"><option value="en">English</option><option value="ja">日本語</option></select></label>
+      <label><span data-label="blue">Blue buttons</span><select id="fb-size"></select></label>
+      <label><span data-label="period">Period T (s)</span><select id="fb-period"></select></label>
+    </div>
+    <p class="fb-instruction" data-label="instruction">Choose the first press time for each button.</p>
+    <div id="fb-buttons" class="fb-buttons"></div>
+    <p id="fb-status" role="status" aria-live="polite"></p>
+    <div class="game-actions">
+      <button id="fb-undo" type="button" data-label="undo">Undo</button>
+      <button id="fb-reset" type="button" data-label="reset">Reset</button>
+      <button id="fb-random" type="button" data-label="random">Random times</button>
+    </div>
+    <div class="fb-playback">
+      <p><span data-label="time">Time</span>: <strong id="fb-time">—</strong> <span data-label="seconds">s</span></p>
+      <div class="game-actions">
+        <button id="fb-play" type="button">Play</button>
+        <button id="fb-step" type="button" data-label="step">Next second</button>
+        <button id="fb-rewind" type="button" data-label="rewind">Rewind</button>
+      </div>
+      <p id="fb-current" aria-live="off"></p>
+    </div>
+    <h3 data-label="timeline">Flash times: first two periods</h3>
+    <p class="fb-note" data-label="note">Numbers are seconds. ×2, ×3, … mark simultaneous flashes.</p>
+    <div id="fb-timeline"></div>
+  </div>
+</section>
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation"><a href="2026-12-27.html" rel="prev">&larr; 2026/12/27</a><a href="../daily_math_puzzle.html">All Problems</a></nav>
+</body>
+</html>
