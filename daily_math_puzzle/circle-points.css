@@ -1,0 +1,22 @@
+#circle-points .cp-initial{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+#circle-points .cp-initial button{padding:7px 3px;font-size:18px;min-height:48px;white-space:nowrap}
+#circle-points .cp-initial button[aria-pressed="true"]{color:#a53e30;background:#fff0eb;border:2px solid #b44c3d}
+#circle-points .cp-initial button[aria-pressed="false"]{color:#00659c;background:#edf6fc}
+#circle-points .cp-initial button:disabled{opacity:.75}
+#circle-points .cp-display{margin-top:22px;border-block:1px solid #ddd;padding-bottom:18px}
+#circle-points svg{display:block;width:100%;max-width:440px;height:auto;margin:auto;overflow:visible}
+#circle-points svg text{font-family:Arial,sans-serif;font-size:24px;font-weight:bold;paint-order:stroke;stroke:white;stroke-width:5px;stroke-linejoin:round}
+#circle-points .cp-clock{text-align:center;margin:0 0 14px;font-variant-numeric:tabular-nums}
+#circle-points .cp-display .game-actions{justify-content:center}
+#circle-points .cp-comparison{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+#circle-points .cp-card{border:1px solid #bbb;border-radius:4px;text-align:center;padding:6px 1px;line-height:1.4;min-width:0}
+#circle-points .cp-card strong{display:block;font-size:15px}
+#circle-points .cp-card span{font-size:21px;white-space:nowrap}
+#circle-points .cp-card[data-reversed="true"]{border:2px solid #a5810b;background:#fff6d8}
+#circle-points .cp-cw{color:#a53e30}
+#circle-points .cp-ccw{color:#00659c}
+#circle-points .cp-legend{font-size:15px}
+#circle-points #cp-record{padding:12px;background:#f3f6f5;margin-bottom:0;overflow-wrap:anywhere}
+#circle-points h3{font-size:18px;margin-bottom:8px}
+#circle-points [data-label="instruction"]{margin-block:16px 10px}
+@media(max-width:400px){#circle-points .cp-initial{gap:5px}#circle-points .cp-comparison{gap:5px}#circle-points .cp-card span{font-size:16px}#circle-points .cp-initial button{font-size:16px}}

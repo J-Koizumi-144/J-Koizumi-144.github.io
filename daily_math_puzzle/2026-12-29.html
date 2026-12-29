@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/12/29: ten points on a circle. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/12/29</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="circle-points.css" type="text/css">
+    <script type="module" src="circle-points.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-12-29" aria-current="page">2026/12/29</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/12/29</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+        <section class="paper problem-statement" lang="en" aria-labelledby="english">
+            <h2 id="english">English</h2>
+<p>Ten points are equally spaced on a circle of circumference 100 cm.
+Label them \(P_1,P_2,\ldots,P_{10}\) in clockwise order.</p>
+<p>The points start moving simultaneously at 1 cm per second, four clockwise and the other six counterclockwise.
+Whenever two points meet, both immediately reverse direction and continue at the same speed.</p>
+<p>After 50 seconds, record the indices of all points whose direction of motion (clockwise or counterclockwise) is opposite to their initial direction.
+Prove that this record alone uniquely determines the initial direction of each point.</p>
+</section>
+
+        <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+            <h2 id="japanese">日本語</h2>
+<p>長さ100cmの円周上に，10個の点が等間隔に並んでいる．
+これらを時計回りに \(P_1,P_2,\ldots,P_{10}\) とする．</p>
+<p>このうち4個は時計回りに，残りの6個は反時計回りに，一斉に毎秒1cmの速さで動き出す．
+2点が出会うたびに，その2点はすぐに向きを変え，同じ速さで引き返す．</p>
+<p>出発から50秒後に，進む向き（時計回りか反時計回りか）が最初と逆になっている点の番号をすべて記録する．
+この記録だけから，各点の最初の向きが一意に決まることを示せ．</p>
+</section>
+
+        <section aria-labelledby="try-it">
+  <h2 id="try-it">Try it</h2>
+  <noscript><p>Enable JavaScript to play. <span lang="ja">操作機能を使うには JavaScript を有効にしてください．</span></p></noscript>
+  <div id="circle-points" class="coin-game" lang="en" hidden>
+    <div class="game-settings">
+      <label><span data-label="language">言語</span><select id="cp-language" aria-label="Language / 言語"><option value="en">English</option><option value="ja">日本語</option></select></label>
+      <label><span data-label="speed">Playback speed</span><select id="cp-speed"><option value="1">1×</option><option value="5" selected>5×</option><option value="10">10×</option></select></label>
+    </div>
+    <p data-label="instruction">Select the four points that start clockwise.</p>
+    <div id="cp-initial" class="cp-initial"></div>
+    <p id="cp-selection" role="status"></p>
+    <div class="game-actions">
+      <button id="cp-random" type="button" data-label="random">Random directions</button>
+      <button id="cp-undo" type="button" data-label="undo">Undo</button>
+      <button id="cp-reset" type="button" data-label="reset">Reset</button>
+    </div>
+    <div class="cp-display">
+      <svg id="cp-circle" viewBox="0 0 440 440" role="img" aria-label="Moving points"></svg>
+      <p class="cp-clock"><span data-label="elapsed">Elapsed time</span>: <strong id="cp-time">0.0</strong> / 50 <span data-label="seconds">s</span></p>
+      <div class="game-actions">
+        <button id="cp-play" type="button">Play</button>
+        <button id="cp-step" type="button" data-label="step">Next second</button>
+        <button id="cp-rewind" type="button" data-label="rewind">Rewind</button>
+      </div>
+    </div>
+    <h3 data-label="comparison">Initial → current direction</h3>
+    <p class="cp-legend"><span class="cp-cw" data-label="clockwise">↻ Clockwise</span> · <span class="cp-ccw" data-label="counterclockwise">↺ Counterclockwise</span></p>
+    <div id="cp-comparison" class="cp-comparison"></div>
+    <p id="cp-record" role="status"></p>
+  </div>
+</section>
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation"><a href="2026-12-28.html" rel="prev">&larr; 2026/12/28</a><a href="../daily_math_puzzle.html">All Problems</a></nav>
+</body>
+</html>
