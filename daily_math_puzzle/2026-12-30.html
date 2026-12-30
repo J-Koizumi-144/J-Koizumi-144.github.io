@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/12/30: one ball every morning. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/12/30</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="numbered-boxes.css" type="text/css">
+    <script type="module" src="numbered-boxes.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-12-30" aria-current="page">2026/12/30</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/12/30</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+        <section class="paper problem-statement" lang="en" aria-labelledby="english">
+            <h2 id="english">English</h2>
+<p>Arrange some empty boxes in a row and give each box except the leftmost one a distinct number.</p>
+<p>Every morning, put one ball into the leftmost box.
+Then check the numbered boxes one at a time in increasing order of their numbers.
+When checking a box, compare it with the box immediately to its left.
+If their ball counts differ by at least two, move one ball from the box with more balls to the one with fewer.</p>
+<p>Every evening, record the number of balls in each box.
+Prove that no box ever has fewer balls in the evening than it had the previous evening.</p>
+</section>
+
+        <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+            <h2 id="japanese">日本語</h2>
+<p>空の箱をいくつか横一列に並べ，左端以外の箱に，互いに異なる番号を付ける．</p>
+<p>毎朝，左端の箱に玉を1個入れる．
+そのあと，番号の付いた箱を番号の小さい順に一つずつ調べる．
+その箱と左隣の箱で玉の数が2個以上違えば，多い方から少ない方へ玉を1個移す．</p>
+<p>毎晩，箱ごとに玉の数を記録する．
+どの箱でも，玉の数が前の晩より減っていることはないことを示せ．</p>
+</section>
+
+        <section aria-labelledby="try-it">
+    <h2 id="try-it">Try it</h2>
+    <noscript><p>Enable JavaScript to play. <span lang="ja">操作機能を使うには JavaScript を有効にしてください．</span></p></noscript>
+    <div id="numbered-boxes" class="nb-app" lang="en" hidden>
+        <div class="nb-settings">
+            <label><span data-nb="language">言語</span> <select id="nb-language" aria-label="Language / 言語"><option value="en">English</option><option value="ja">日本語</option></select></label>
+            <label><span data-nb="boxes">Boxes</span> <select id="nb-size"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option></select></label>
+        </div>
+        <p class="nb-guide" data-nb="guide">Select two number cards to swap them. Changing the order starts again from empty boxes.</p>
+        <div class="nb-actions"><button id="nb-swap" disabled data-nb="swap">Swap numbers</button><button id="nb-random" data-nb="random">Random order</button><button id="nb-clear" disabled data-nb="clear">Clear selection</button></div>
+        <div class="nb-timing"><strong id="nb-time"></strong><span id="nb-total"></span></div>
+        <div id="nb-board" class="nb-board" role="group"></div>
+        <p id="nb-message" role="status" aria-live="polite" aria-atomic="true"></p>
+        <div class="nb-actions nb-play"><button id="nb-step"></button><button id="nb-day" data-nb="day">Continue to evening</button></div>
+        <div class="nb-actions"><button id="nb-undo" disabled data-nb="undo">Undo</button><button id="nb-reset" data-nb="reset">Reset</button></div>
+        <h3 data-nb="records">Evening records</h3>
+        <p class="nb-note" data-nb="recent">The latest six evenings, from left to right across the boxes.</p>
+        <div id="nb-records"></div>
+    </div>
+</section>
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation"><a href="2026-12-29.html" rel="prev">&larr; 2026/12/29</a><a href="../daily_math_puzzle.html">All Problems</a></nav>
+</body>
+</html>
