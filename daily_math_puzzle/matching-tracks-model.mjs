@@ -1,0 +1,7 @@
+export const initialTracks=[[0,1,0,1,2,3,2,1,2,3],[0,1,2,3,2,3,2,1,2,3]];
+export function validTrack(a,n){return [1,3,5].includes(n)&&Array.isArray(a)&&a.length===3*n+1&&a[0]===0&&a.at(-1)===3&&a.every((x,i)=>Number.isInteger(x)&&x>=0&&x<=3&&(!i||Math.abs(x-a[i-1])===1));}
+export function createState(tracks){const n=(tracks?.[0]?.length-1)/3;if(!Array.isArray(tracks)||tracks.length!==2||!tracks.every(a=>validTrack(a,n)))throw Error('Invalid tracks');return {tracks:tracks.map(a=>a.slice()),positions:[0,0],moves:0};}
+export function canMove(s,d){return Array.isArray(d)&&d.length===2&&d.every((v,i)=>[-1,1].includes(v)&&s.positions[i]+v>=0&&s.positions[i]+v<s.tracks[i].length)&&s.tracks[0][s.positions[0]+d[0]]===s.tracks[1][s.positions[1]+d[1]];}
+export function move(s,d){if(!canMove(s,d))return null;return {...s,positions:s.positions.map((v,i)=>v+d[i]),moves:s.moves+1};}
+export function complete(s){return s.positions.every((p,i)=>p===s.tracks[i].length-1);}
+export function randomTrack(n,rng=Math.random){if(![1,3,5].includes(n))throw Error('Invalid size');const length=3*n,ways=Array.from({length:length+1},()=>[0,0,0,0]);ways[0][3]=1;for(let k=1;k<=length;k++)for(let x=0;x<=3;x++)ways[k][x]=(ways[k-1][x-1]||0)+(ways[k-1][x+1]||0);const a=[0];for(let remaining=length;remaining>0;remaining--){const x=a.at(-1),lower=ways[remaining-1][x-1]||0,upper=ways[remaining-1][x+1]||0;a.push(rng()*(lower+upper)<lower?x-1:x+1);}return a;}

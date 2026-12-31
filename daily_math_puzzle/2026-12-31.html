@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2026/12/31: two tokens following matching numbers. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2026/12/31</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="matching-tracks.css" type="text/css">
+    <script type="module" src="matching-tracks.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2026-12-31" aria-current="page">2026/12/31</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2026/12/31</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+        <section class="paper problem-statement" lang="en" aria-labelledby="english">
+            <h2 id="english">English</h2>
+<p>Let \(n\) be a positive odd integer.
+There are two tracks, each consisting of a horizontal row of \(3n+1\) squares.
+Each square is marked with one of the numbers \(0,1,2,3\).
+On each track, the leftmost square is marked \(0\), the rightmost square is marked \(3\), and the numbers on adjacent squares differ by \(1\).</p>
+<p>Place a token on the leftmost square of each track.
+On each move, slide both tokens one square, choosing left or right separately for each token.
+The two destination squares must have the same number.</p>
+<p>Find, in terms of \(n\), the least \(T\) such that for every allowed labeling, both tokens can be on their respective rightmost squares after at most \(T\) moves.</p>
+</section>
+
+        <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+            <h2 id="japanese">日本語</h2>
+<p>\(n\) を正の奇数とする．
+\(3n+1\) マスが横一列に並んだ道が2本ある．
+各マスには \(0,1,2,3\) のいずれかが書かれている．
+どちらの道でも，左端は \(0\)，右端は \(3\) で，隣り合うマスに書かれた数の差は \(1\) である．</p>
+<p>それぞれの道の左端に駒を1個ずつ置く．
+1手で，二つの駒をそれぞれ左右どちらかに1マスずつ動かす．
+ただし，移動先の二つのマスには同じ数が書かれていなければならない．</p>
+<p>どんな数の並びでも，\(T\) 手以内に二つの駒をともに右端に置けるような最小の \(T\) を，\(n\) で表せ．</p>
+</section>
+
+        <section aria-labelledby="try-it">
+<h2 id="try-it">Try it</h2>
+<noscript><p>Enable JavaScript to play. <span lang="ja">操作機能を使うには JavaScript を有効にしてください．</span></p></noscript>
+<div id="matching-tracks" class="mt-app" lang="en" hidden>
+<div class="mt-settings"><label><span data-mt="language">言語</span> <select id="mt-language" aria-label="Language / 言語"><option value="en">English</option><option value="ja">日本語</option></select></label><label>n <select id="mt-size"><option>1</option><option selected>3</option><option>5</option></select></label></div>
+<p data-mt="guide">Choose a direction for each token, then move both.</p>
+<div id="mt-board">
+<div class="mt-track-group"><h3 id="mt-top-title"></h3><div id="mt-top" class="mt-track" role="img"></div><p id="mt-top-position" class="mt-position"></p><div class="mt-directions"><button id="mt-top-left" type="button"></button><button id="mt-top-right" type="button"></button></div></div>
+<div class="mt-track-group"><h3 id="mt-bottom-title"></h3><div id="mt-bottom" class="mt-track" role="img"></div><p id="mt-bottom-position" class="mt-position"></p><div class="mt-directions"><button id="mt-bottom-left" type="button"></button><button id="mt-bottom-right" type="button"></button></div></div>
+</div>
+<div class="mt-stats"><strong id="mt-moves"></strong><span id="mt-value"></span></div>
+<p id="mt-message" role="status" aria-live="polite" aria-atomic="true"></p>
+<div class="mt-actions"><button id="mt-move" data-mt="move" disabled>Move both</button><button id="mt-clear" data-mt="clear" disabled>Clear selection</button></div>
+<div class="mt-actions"><button id="mt-undo" data-mt="undo" disabled>Undo</button><button id="mt-reset" data-mt="reset">Reset</button><button id="mt-random" data-mt="random">New tracks</button></div>
+<details id="mt-editor"><summary data-mt="edit">Edit tracks</summary><p data-mt="editGuide">Separate the numbers with spaces. Applying starts again from the left ends.</p><label><span data-mt="top">Top track</span><input id="mt-edit-top" type="text" inputmode="numeric" autocomplete="off"></label><label><span data-mt="bottom">Bottom track</span><input id="mt-edit-bottom" type="text" inputmode="numeric" autocomplete="off"></label><button id="mt-apply" data-mt="apply">Apply tracks</button><p id="mt-edit-message" role="status"></p></details>
+</div></section>
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation"><a href="2026-12-30.html" rel="prev">&larr; 2026/12/30</a><a href="../daily_math_puzzle.html">All Problems</a></nav>
+</body>
+</html>
