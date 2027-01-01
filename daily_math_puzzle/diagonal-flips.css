@@ -1,0 +1,17 @@
+#diagonal-flips {padding:20px;}
+#diagonal-flips .game-settings {justify-content:flex-start;}
+#diagonal-flips .game-settings label:first-child {margin-right:auto;}
+#diagonal-flips .game-stats {grid-template-columns:repeat(3,minmax(0,1fr));}
+#diagonal-flips .game-stats dt {line-height:1.4;overflow-wrap:anywhere;}
+#diagonal-flips #df-instruction {font-size:15px;line-height:1.6;margin:16px 0;}
+#diagonal-flips #df-board {display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));width:min(100%,360px);margin:20px auto;border:2px solid #555;box-sizing:border-box;}
+#diagonal-flips #df-board[data-complete="true"] {border-color:#0b8989;box-shadow:0 0 14px #0b898977;}
+#diagonal-flips #df-board .df-cell {position:relative;aspect-ratio:1;min-height:0;min-width:0;padding:0;border:1px solid #888;border-radius:0;background:#fff;touch-action:manipulation;}
+#diagonal-flips #df-board .df-cell[data-black="true"] {background:#292929;}
+#diagonal-flips #df-board .df-cell[data-diagonal="true"]::after {content:"";position:absolute;width:7px;height:7px;border-radius:50%;background:#aaa;top:5px;left:5px;}
+#diagonal-flips #df-board .df-cell[data-black="true"][data-diagonal="true"]::after {background:#eee;}
+#diagonal-flips #df-board .df-cell[aria-pressed="true"] {box-shadow:inset 0 0 0 3px #008da2;z-index:1;}
+#diagonal-flips #df-board .df-cell[data-start="true"]::before {content:"";position:absolute;inset:7px;border:2px dashed #008da2;}
+#diagonal-flips #df-directions button[aria-pressed="true"] {background:#e4f3f3;border-color:#087b7f;font-weight:bold;}
+#diagonal-flips #df-board .df-cell:focus-visible {outline:3px solid #e87500;outline-offset:-5px;z-index:2;}
+@media(max-width:520px){#diagonal-flips {padding:12px;}#diagonal-flips .game-settings{gap:8px;}#diagonal-flips .game-stats dt{font-size:13px;}}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2027/01/01: turning only the diagonal black. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2027/01/01</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="diagonal-flips.css" type="text/css">
+    <script type="module" src="diagonal-flips.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2027-01-01" aria-current="page">2027/01/01</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2027/01/01</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+        <section class="paper problem-statement" lang="en" aria-labelledby="english">
+            <h2 id="english">English</h2>
+<p>Let \(n\) and \(k\) be positive integers with \(k\leq n\).
+Starting with an all-white \(n\times n\) grid, we repeatedly flip the colors of \(k\) consecutive squares in a single row or column.</p>
+<p>Find all pairs \((n,k)\) for which we can make all \(n\) squares on the diagonal from the top left to the bottom right black and leave every other square white.</p>
+</section>
+
+        <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+            <h2 id="japanese">日本語</h2>
+<p>\(n,k\) を正の整数とし，\(k\leq n\) とする．
+白一色の \(n\times n\) の方眼で，縦または横に連続する \(k\) マスの白黒を反転する操作を何回か行う．</p>
+<p>この操作で，左上から右下への対角線上の \(n\) マスだけを黒くできるような \((n,k)\) をすべて求めよ．</p>
+</section>
+
+        <section aria-labelledby="try-it">
+  <h2 id="try-it">Try it</h2>
+  <noscript><p>Enable JavaScript to play. <span lang="ja">操作機能を使うには JavaScript を有効にしてください．</span></p></noscript>
+  <div id="diagonal-flips" class="coin-game" hidden lang="en">
+    <div class="game-settings">
+      <label><span id="df-language-label">言語</span><select id="df-language" aria-label="Language / 言語"><option value="en">English</option><option value="ja">日本語</option></select></label>
+      <label>n <select id="df-size" aria-label="n"><option>1</option><option>2</option><option>3</option><option selected>4</option><option>5</option><option>6</option></select></label>
+      <label>k <select id="df-length" aria-label="k"></select></label>
+    </div>
+    <p id="df-instruction"></p>
+    <div class="game-actions" id="df-directions" role="group">
+      <button id="df-horizontal" type="button" aria-pressed="true"></button>
+      <button id="df-vertical" type="button" aria-pressed="false"></button>
+    </div>
+    <div id="df-board" role="group"></div>
+    <div class="game-actions"><button id="df-flip" class="merge-button" type="button" disabled></button><button id="df-clear" type="button" disabled></button></div>
+    <p id="df-message" class="game-message" role="status" aria-live="polite" aria-atomic="true"></p>
+    <dl class="game-stats">
+      <div><dt id="df-moves-label"></dt><dd id="df-moves">0</dd></div>
+      <div><dt id="df-missing-label"></dt><dd id="df-missing">4</dd></div>
+      <div><dt id="df-outside-label"></dt><dd id="df-outside">0</dd></div>
+    </dl>
+    <div class="game-actions"><button id="df-undo" type="button" disabled></button><button id="df-reset" type="button"></button></div>
+  </div>
+</section>
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation"><a href="2026-12-31.html" rel="prev">&larr; 2026/12/31</a><a href="../daily_math_puzzle.html">All Problems</a></nav>
+</body>
+</html>
