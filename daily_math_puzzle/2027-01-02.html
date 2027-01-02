@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Math Puzzle 2027/01/02: parallel red-blue segments. Problem in English and Japanese.">
+    <title>Daily Math Puzzle 2027/01/02</title>
+    <link rel="stylesheet" href="../style.css" type="text/css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="parallel-segments.css" type="text/css">
+    <script type="module" src="parallel-segments.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VKET2GEYCJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-VKET2GEYCJ');
+    </script>
+</head>
+<body>
+    <nav class="navigation" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> &gt; <a href="../daily_math_puzzle.html">Daily Math Puzzle</a> &gt; <time datetime="2027-01-02" aria-current="page">2027/01/02</time>
+    </nav>
+    <main>
+        <h2>Daily Math Puzzle 2027/01/02</h2>
+        <p class="puzzle-meta"><a href="https://x.com/DailyMathPuzzle">Daily Math Puzzle on X</a></p>
+
+        <section class="paper problem-statement" lang="en" aria-labelledby="english">
+            <h2 id="english">English</h2>
+<p>The vertices of a regular \(2n\)-gon are colored red and blue, with \(n\) vertices of each color.</p>
+<p>Prove that among the segments joining a red vertex to a blue vertex, we can choose more than \(n/2\) that are pairwise parallel.</p>
+</section>
+
+        <section class="paper problem-statement" lang="ja" aria-labelledby="japanese">
+            <h2 id="japanese">日本語</h2>
+<p>正 \(2n\) 角形の頂点を赤と青に \(n\) 個ずつ塗った．</p>
+<p>赤い頂点と青い頂点を結ぶ線分の中から，互いに平行なものを \(n/2\) 本より多く選べることを示せ．</p>
+</section>
+
+        <section aria-labelledby="try-it">
+  <h2 id="try-it">Try it</h2>
+  <noscript><p>Enable JavaScript to play. <span lang="ja">操作機能を使うには JavaScript を有効にしてください．</span></p></noscript>
+  <div id="parallel-segments" class="coin-game" hidden lang="en">
+    <div class="game-settings">
+      <label><span id="ps-language-label">言語</span><select id="ps-language" aria-label="Language / 言語"><option value="en">English</option><option value="ja">日本語</option></select></label>
+      <label>n <select id="ps-size" aria-label="n"><option>2</option><option>3</option><option selected>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
+      <button id="ps-random" type="button"></button>
+    </div>
+    <p id="ps-instruction"></p>
+    <div id="ps-board" role="group"><svg id="ps-lines" viewBox="-1.25 -1.25 2.5 2.5" aria-hidden="true"></svg><div id="ps-vertices"></div></div>
+    <div class="game-actions"><button id="ps-show" type="button" disabled></button><button id="ps-swap" type="button" disabled></button><button id="ps-clear" type="button" disabled></button></div>
+    <p id="ps-message" class="game-message" role="status" aria-live="polite" aria-atomic="true"></p>
+    <p id="ps-count"></p>
+    <h3 id="ps-directions-title"></h3>
+    <div id="ps-directions" role="group"></div>
+    <div class="game-actions"><button id="ps-undo" type="button" disabled></button><button id="ps-reset" type="button"></button></div>
+  </div>
+</section>
+    </main>
+    <nav class="puzzle-footer" aria-label="Problem navigation"><a href="2027-01-01.html" rel="prev">&larr; 2027/01/01</a><a href="../daily_math_puzzle.html">All Problems</a></nav>
+</body>
+</html>

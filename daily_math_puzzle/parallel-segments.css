@@ -1,0 +1,22 @@
+#parallel-segments {max-width:700px;margin:0 auto}
+#parallel-segments .game-settings {display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+#parallel-segments button,#parallel-segments select {min-height:40px;font:inherit;touch-action:manipulation}
+#parallel-segments .game-actions {display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+#parallel-segments button {padding:7px 12px;border:1px solid #9099a4;border-radius:6px;background:#fff;color:#243142;cursor:pointer}
+#parallel-segments button:disabled {opacity:.45;cursor:default}
+#parallel-segments button:focus-visible {outline:3px solid #e2a600;outline-offset:3px}
+#ps-board {position:relative;width:100%;max-width:500px;aspect-ratio:1;margin:8px auto}
+#ps-lines {position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#ps-vertices .ps-vertex {position:absolute;transform:translate(-50%,-50%);width:38px;height:38px;min-height:38px;border-radius:50%;padding:0;color:white;font-size:14px;font-weight:bold;border:2px solid white;box-shadow:0 0 0 1px #596575}
+#ps-vertices .ps-vertex[data-color=r] {background:#c5413d}
+#ps-vertices .ps-vertex[data-color=b] {background:#0072b2}
+#ps-vertices .ps-vertex[aria-pressed=true] {outline:4px solid #d8a400;outline-offset:2px}
+#ps-directions {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+#ps-directions button {display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:6px}
+#ps-directions svg {width:25px;height:25px;flex:none}
+#ps-directions button[aria-pressed=true] {background:#e2f2ef;border:2px solid #08766a}
+#ps-count {font-weight:bold;min-height:1.5em}
+#ps-message {min-height:1.5em}
+#ps-directions-title {font-size:1em;font-weight:normal}
+@media(min-width:650px){#ps-directions {grid-template-columns:repeat(8,minmax(0,1fr))}}
+@media(max-width:400px){#parallel-segments{padding:8px}}
